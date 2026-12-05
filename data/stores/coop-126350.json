@@ -6,29 +6,12 @@
     "status": "ok",
     "stale": false,
     "error": "",
-    "fetched_at": "2026-12-04T02:46:19+00:00",
-    "checked_at": "2026-12-04T02:46:19+00:00",
-    "product_count": 108,
-    "offer_count": 42
+    "fetched_at": "2026-12-05T10:03:25+00:00",
+    "checked_at": "2026-12-05T10:03:25+00:00",
+    "product_count": 106,
+    "offer_count": 41
   },
   "products": [
-    {
-      "store": "coop-126350",
-      "name": "Standardmjölk Längre Hållbarhet",
-      "brand": "Coop",
-      "size": 1.5,
-      "unit": "l",
-      "price": 16.95,
-      "compare_price": 11.3,
-      "compare_unit": "l",
-      "offer": true,
-      "offer_text": "2FÖR30 Mjölk 1.5l-2 för 30:-",
-      "valid_until": "2027-10-03",
-      "url": "https://www.coop.se/handla/sok/?q=7300156581006",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1779201102/cloud/683162.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": "mjölk"
-    },
     {
       "store": "coop-126350",
       "name": "Mellanmjölk Längre Hållbarhet",
@@ -43,24 +26,24 @@
       "valid_until": "2027-10-03",
       "url": "https://www.coop.se/handla/sok/?q=7300156573186",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1780931497/cloud/700440.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "mjölk"
     },
     {
       "store": "coop-126350",
-      "name": "Standardmjölk ESL",
+      "name": "Standardmjölk Längre Hållbarhet",
       "brand": "Coop",
-      "size": 1.0,
+      "size": 1.5,
       "unit": "l",
-      "price": 13.5,
-      "compare_price": 13.5,
+      "price": 16.95,
+      "compare_price": 11.3,
       "compare_unit": "l",
-      "offer": false,
-      "offer_text": "",
-      "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7300156596451",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1779200607/cloud/683128.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "offer": true,
+      "offer_text": "2FÖR30 Mjölk 1.5l-2 för 30:-",
+      "valid_until": "2027-10-03",
+      "url": "https://www.coop.se/handla/sok/?q=7300156581006",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1779201102/cloud/683162.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "mjölk"
     },
     {
@@ -77,24 +60,41 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156593528",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1780537442/cloud/696010.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "mjölk"
     },
     {
       "store": "coop-126350",
-      "name": "Standardmjölk",
+      "name": "Standardmjölk ESL",
       "brand": "Coop",
-      "size": 1000.0,
-      "unit": "ml",
-      "price": 11.95,
-      "compare_price": 11.95,
+      "size": 1.0,
+      "unit": "l",
+      "price": 13.5,
+      "compare_price": 13.5,
       "compare_unit": "l",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7300156578143",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726746384/cloud/387222.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "url": "https://www.coop.se/handla/sok/?q=7300156596451",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1779200607/cloud/683128.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
+      "query": "mjölk"
+    },
+    {
+      "store": "coop-126350",
+      "name": "Laktosfri Mellanmjölk",
+      "brand": "Arla Ko®",
+      "size": 1.0,
+      "unit": "l",
+      "price": 19.38,
+      "compare_price": 19.38,
+      "compare_unit": "l",
+      "offer": false,
+      "offer_text": "",
+      "valid_until": "",
+      "url": "https://www.coop.se/handla/sok/?q=7310865067883",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652271/cloud/481502.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "mjölk"
     },
     {
@@ -111,7 +111,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156578129",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726746366/cloud/387221.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "mjölk"
     },
     {
@@ -128,7 +128,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070008708",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1661934051/cloud/258029.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "bröd"
     },
     {
@@ -145,24 +145,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070004106",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1719294339/cloud/367043.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": "bröd"
-    },
-    {
-      "store": "coop-126350",
-      "name": "Grekiskt Bröd",
-      "brand": "Bonjour",
-      "size": 600.0,
-      "unit": "g",
-      "price": 25.0,
-      "compare_price": 47.25,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Grekiskt Bröd-25:- /st",
-      "valid_until": "2026-12-06",
-      "url": "https://www.coop.se/handla/sok/?q=7391288218007",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1591104463/400920.jpg",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "bröd"
     },
     {
@@ -179,7 +162,24 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070008494",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1716802108/cloud/358496.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
+      "query": "bröd"
+    },
+    {
+      "store": "coop-126350",
+      "name": "Grekiskt Bröd",
+      "brand": "Bonjour",
+      "size": 600.0,
+      "unit": "g",
+      "price": 25.0,
+      "compare_price": 47.25,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Grekiskt Bröd-25:- /st",
+      "valid_until": "2026-12-06",
+      "url": "https://www.coop.se/handla/sok/?q=7391288218007",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1591104463/400920.jpg",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "bröd"
     },
     {
@@ -196,7 +196,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070008609",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1704186870/cloud/315258.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "bröd"
     },
     {
@@ -213,7 +213,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311073456780",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1647013873/cloud/249124.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "bröd"
     },
     {
@@ -230,7 +230,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156503091",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1778678175/cloud/680698.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -247,7 +247,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7332489005904",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1771357064/cloud/618544.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -264,7 +264,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156482679",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1760705270/cloud/544515.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -281,7 +281,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7332489009025",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1705657310/cloud/320624.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -298,7 +298,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7316840210077",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1759305687/cloud/529243.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -315,7 +315,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7392765014280",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1611063124/417591.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ägg"
     },
     {
@@ -332,7 +332,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2339401100001",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1634224873/cloud/224529.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "banan"
     },
     {
@@ -349,7 +349,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2317401100009",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1440062640/49613.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "banan"
     },
     {
@@ -366,7 +366,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7350000552935",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1765406216/cloud/580199.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "banan"
     },
     {
@@ -375,15 +375,15 @@
       "brand": "CORNY",
       "size": 50.0,
       "unit": "g",
-      "price": 11.31,
-      "compare_price": 226.2,
+      "price": 11.83,
+      "compare_price": 236.6,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=4011800002077",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747373884/cloud/480252.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "banan"
     },
     {
@@ -392,15 +392,15 @@
       "brand": "Corny",
       "size": 50.0,
       "unit": "g",
-      "price": 10.36,
-      "compare_price": 207.2,
+      "price": 11.31,
+      "compare_price": 226.2,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=4011800564513",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1765962330/cloud/589330.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "banan"
     },
     {
@@ -417,7 +417,7 @@
       "valid_until": "2026-12-20",
       "url": "https://www.coop.se/handla/sok/?q=7310760012896",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676905402/cloud/274664.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
@@ -434,7 +434,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=8711000530085",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1762457505/cloud/551035.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
@@ -451,7 +451,7 @@
       "valid_until": "2026-12-20",
       "url": "https://www.coop.se/handla/sok/?q=7310760012315",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676905217/cloud/274646.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
@@ -468,7 +468,7 @@
       "valid_until": "2026-12-20",
       "url": "https://www.coop.se/handla/sok/?q=7310760012919",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676904843/cloud/274612.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
@@ -485,12 +485,12 @@
       "valid_until": "2026-12-20",
       "url": "https://www.coop.se/handla/sok/?q=7310760012902",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676905322/cloud/274657.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
       "store": "coop-126350",
-      "name": "Bryggkaffe Mörkrost Wanyama",
+      "name": "Bryggkaffe Extra Mörkrost Festivita",
       "brand": "Arvid Nordquist",
       "size": 500.0,
       "unit": "g",
@@ -500,9 +500,9 @@
       "offer": true,
       "offer_text": "Bryggkaffe 2 för 140kr-2 för 140:-",
       "valid_until": "2026-12-20",
-      "url": "https://www.coop.se/handla/sok/?q=7310760012391",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676904790/cloud/274608.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "url": "https://www.coop.se/handla/sok/?q=7310760012308",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1676904949/cloud/274622.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kaffe"
     },
     {
@@ -511,15 +511,15 @@
       "brand": "Coop",
       "size": 500.0,
       "unit": "g",
-      "price": 12.5,
-      "compare_price": 25.0,
+      "price": 12.95,
+      "compare_price": 25.9,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "3FÖR33 Pasta-3 för 33:-",
       "valid_until": "2027-10-03",
       "url": "https://www.coop.se/handla/sok/?q=7340191165588",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726149729/cloud/385426.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "pasta"
     },
     {
@@ -528,15 +528,15 @@
       "brand": "Coop",
       "size": 500.0,
       "unit": "g",
-      "price": 12.5,
-      "compare_price": 25.0,
+      "price": 12.95,
+      "compare_price": 25.9,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "3FÖR33 Pasta-3 för 33:-",
       "valid_until": "2027-10-03",
       "url": "https://www.coop.se/handla/sok/?q=7340191165649",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726581648/cloud/386446.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "pasta"
     },
     {
@@ -545,32 +545,15 @@
       "brand": "Coop",
       "size": 500.0,
       "unit": "g",
-      "price": 12.5,
-      "compare_price": 25.0,
+      "price": 12.95,
+      "compare_price": 25.9,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "3FÖR33 Pasta-3 för 33:-",
       "valid_until": "2027-10-03",
       "url": "https://www.coop.se/handla/sok/?q=7340191165595",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1727349103/cloud/389764.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": "pasta"
-    },
-    {
-      "store": "coop-126350",
-      "name": "Pasta Tagliatelle med ägg",
-      "brand": "Coop",
-      "size": 500.0,
-      "unit": "g",
-      "price": 23.95,
-      "compare_price": 47.9,
-      "compare_unit": "kg",
-      "offer": false,
-      "offer_text": "",
-      "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7340191144880",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726737638/cloud/387075.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "pasta"
     },
     {
@@ -587,24 +570,24 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7350027797272",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1762468717/cloud/551135.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "pasta"
     },
     {
       "store": "coop-126350",
-      "name": "Pasta Ruote",
+      "name": "Pasta Tagliatelle med ägg",
       "brand": "Coop",
       "size": 500.0,
       "unit": "g",
-      "price": 12.5,
-      "compare_price": 25.0,
+      "price": 24.5,
+      "compare_price": 49.0,
       "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "3FÖR33 Pasta-3 för 33:-",
-      "valid_until": "2027-10-03",
-      "url": "https://www.coop.se/handla/sok/?q=7340191165663",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726581865/cloud/386456.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "offer": false,
+      "offer_text": "",
+      "valid_until": "",
+      "url": "https://www.coop.se/handla/sok/?q=7340191144880",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726737638/cloud/387075.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "pasta"
     },
     {
@@ -621,7 +604,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2340375400004",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1775645837/cloud/647078.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ost"
     },
     {
@@ -638,7 +621,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2340415200007",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652504/cloud/481520.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ost"
     },
     {
@@ -655,7 +638,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311870011205",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1759602987/cloud/533367.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ost"
     },
     {
@@ -672,7 +655,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2340375700005",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1775645849/cloud/647080.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ost"
     },
     {
@@ -689,7 +672,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2340420400003",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1759604548/cloud/533441.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ost"
     },
     {
@@ -706,7 +689,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2317480600001",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1654157612/cloud/206103.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "tomat"
     },
     {
@@ -723,7 +706,24 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340007915802",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1591770225/401222.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
+      "query": "tomat"
+    },
+    {
+      "store": "coop-126350",
+      "name": "Tomat",
+      "brand": "",
+      "size": null,
+      "unit": "",
+      "price": 39.9,
+      "compare_price": 39.9,
+      "compare_unit": "kg",
+      "offer": false,
+      "offer_text": "",
+      "valid_until": "",
+      "url": "https://www.coop.se/handla/sok/?q=2317406300008",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1445033204/49629.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "tomat"
     },
     {
@@ -732,15 +732,15 @@
       "brand": "COOP",
       "size": 400.0,
       "unit": "g",
-      "price": 54.9,
-      "compare_price": 137.25,
+      "price": 53.9,
+      "compare_price": 134.75,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156598929",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1736333735/cloud/421741.jpg",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "tomat"
     },
     {
@@ -757,7 +757,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7330583002706",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1439904402/48724.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "tomat"
     },
     {
@@ -774,24 +774,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300156598943",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1736345212/cloud/421813.jpg",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": "tomat"
-    },
-    {
-      "store": "coop-126350",
-      "name": "Tomater",
-      "brand": "Änglamark",
-      "size": 500.0,
-      "unit": "g",
-      "price": 48.9,
-      "compare_price": 97.8,
-      "compare_unit": "kg",
-      "offer": false,
-      "offer_text": "",
-      "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7300156493552",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1445033204/49629.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "tomat"
     },
     {
@@ -800,15 +783,15 @@
       "brand": "Sevan",
       "size": 2.0,
       "unit": "kg",
-      "price": 90.86,
-      "compare_price": 45.43,
+      "price": 91.8,
+      "compare_price": 45.9,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7331217015734",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1709123008/cloud/331059.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -817,15 +800,15 @@
       "brand": "Sevan",
       "size": 2.0,
       "unit": "kg",
-      "price": 68.93,
-      "compare_price": 34.47,
+      "price": 69.88,
+      "compare_price": 34.94,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7331217015710",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1709122941/cloud/331050.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -834,15 +817,15 @@
       "brand": "Coop",
       "size": 1000.0,
       "unit": "g",
-      "price": 26.26,
-      "compare_price": 26.26,
+      "price": 26.79,
+      "compare_price": 26.79,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340011352228",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1734536729/cloud/417348.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -851,15 +834,15 @@
       "brand": "Coop",
       "size": 1000.0,
       "unit": "g",
-      "price": 34.78,
-      "compare_price": 34.78,
+      "price": 35.48,
+      "compare_price": 35.48,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340011495109",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1736245525/cloud/421359.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -876,7 +859,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=5410673005847",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1629705529/cloud/232697.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -885,15 +868,15 @@
       "brand": "Mahmood",
       "size": 4.5,
       "unit": "kg",
-      "price": 153.3,
-      "compare_price": 34.07,
+      "price": 156.37,
+      "compare_price": 34.75,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=8680417214232",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1739203428/cloud/437390.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "ris"
     },
     {
@@ -902,15 +885,15 @@
       "brand": "Kronfågel",
       "size": 1000.0,
       "unit": "g",
-      "price": 111.0,
-      "compare_price": 111.0,
+      "price": 113.0,
+      "compare_price": 113.0,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7300322544002",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1792585348/cloud/767780.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -927,7 +910,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2307116100005",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1580775841/392332.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -944,7 +927,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7313940580093",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1625957267/cloud/183958.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -961,7 +944,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2307136100009",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1723034371/cloud/376381.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -970,15 +953,15 @@
       "brand": "Xtra",
       "size": 700.0,
       "unit": "g",
-      "price": 55.01,
-      "compare_price": 78.59,
+      "price": 55.45,
+      "compare_price": 79.21,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340191176409",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1746023023/cloud/473940.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -995,7 +978,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=2307116800004",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1677598501/cloud/275149.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "kyckling"
     },
     {
@@ -1012,7 +995,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865005168",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1623365419/131876.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1029,7 +1012,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311870010970",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1702637091/cloud/311430.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1046,7 +1029,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865560759",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1631117773/cloud/233828.jpg",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1063,7 +1046,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311870010987",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1702638576/cloud/311457.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1080,7 +1063,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865561121",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1530307395/309788.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1097,7 +1080,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865005304",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1530305614/309769.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "smör"
     },
     {
@@ -1114,7 +1097,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=6414301028283",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1733409211/cloud/414193.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1123,15 +1106,15 @@
       "brand": "Lambi",
       "size": 20.0,
       "unit": "st",
-      "price": 147.0,
-      "compare_price": 61.25,
+      "price": 148.0,
+      "compare_price": 61.67,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=6414301035038",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1738132418/cloud/428789.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1140,15 +1123,15 @@
       "brand": "Lambi",
       "size": 12.0,
       "unit": "st",
-      "price": 76.5,
-      "compare_price": 65.72,
+      "price": 76.95,
+      "compare_price": 66.11,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=6414301054060",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1733224402/cloud/412080.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1157,15 +1140,15 @@
       "brand": "Lambi",
       "size": 18.0,
       "unit": "st",
-      "price": 112.0,
-      "compare_price": 64.15,
+      "price": 113.0,
+      "compare_price": 64.72,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=6414301054169",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1768583754/cloud/599608.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1174,15 +1157,15 @@
       "brand": "Coop",
       "size": 516.0,
       "unit": "g",
-      "price": 37.95,
-      "compare_price": 73.55,
+      "price": 38.5,
+      "compare_price": 74.61,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340191169678",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1729694291/cloud/396541.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1191,15 +1174,15 @@
       "brand": "Xtra",
       "size": 519.2,
       "unit": "g",
-      "price": 23.95,
-      "compare_price": 46.15,
+      "price": 24.5,
+      "compare_price": 47.21,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7340191166851",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1724735073/cloud/380962.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1216,7 +1199,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070337297",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1772803187/cloud/625260.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "hönö"
     },
     {
@@ -1233,7 +1216,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070003567",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1704186364/cloud/315234.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "hönö"
     },
     {
@@ -1250,7 +1233,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070003543",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1704186808/cloud/315254.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "hönö"
     },
     {
@@ -1267,12 +1250,12 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7311070004205",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1791899391/cloud/764059.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "hönö"
     },
     {
       "store": "coop-126350",
-      "name": "Laktosfri Mellanmjölk",
+      "name": "Laktosfri Standardmjölk",
       "brand": "Arla Ko®",
       "size": 1.0,
       "unit": "l",
@@ -1282,9 +1265,9 @@
       "offer": false,
       "offer_text": "",
       "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7310865067883",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652271/cloud/481502.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "url": "https://www.coop.se/handla/sok/?q=7310865078216",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1777989398/cloud/671274.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1301,24 +1284,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865067944",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652274/cloud/481503.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": "laktosfri mjölk"
-    },
-    {
-      "store": "coop-126350",
-      "name": "Laktosfri Standardmjölk",
-      "brand": "Arla Ko®",
-      "size": 1.0,
-      "unit": "l",
-      "price": 19.38,
-      "compare_price": 19.38,
-      "compare_unit": "l",
-      "offer": false,
-      "offer_text": "",
-      "valid_until": "",
-      "url": "https://www.coop.se/handla/sok/?q=7310865078216",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1777989398/cloud/671274.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1335,7 +1301,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=7310865875020",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652491/cloud/481519.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1352,7 +1318,7 @@
       "valid_until": "",
       "url": "https://www.coop.se/handla/sok/?q=6408432086564",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747741059/cloud/482313.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1369,7 +1335,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=7300156587121",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1733237643/cloud/412279.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1386,7 +1352,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=7300156587138",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726758135/cloud/387404.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1403,7 +1369,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=7300156587145",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1726737237/cloud/387055.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1420,7 +1386,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=7300156598905",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1794945240/cloud/778821.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1437,7 +1403,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2317258800008",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1730715833/cloud/399225.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1454,7 +1420,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2317421400004",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1675260147/cloud/273181.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1471,7 +1437,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2340403400006",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1633447394/cloud/235885.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1488,7 +1454,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2340412000006",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1633380217/cloud/235557.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1505,7 +1471,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2340418100007",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747652520/cloud/481522.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1522,7 +1488,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2340428600009",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1747376843/cloud/480412.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1539,7 +1505,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2364731500009",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1765952460/cloud/589165.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1549,14 +1515,14 @@
       "size": null,
       "unit": "",
       "price": 95.4,
-      "compare_price": 212.0,
+      "compare_price": 216.73,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "Kalkonbröstfilé mörad-159:- /kg",
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2366013700008",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1595219953/403937.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1573,7 +1539,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2371582700007",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1738633882/cloud/433931.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1590,7 +1556,7 @@
       "valid_until": "2026-12-06",
       "url": "https://www.coop.se/handla/sok/?q=2385912200006",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1651671893/cloud/251579.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1607,7 +1573,7 @@
       "valid_until": "2026-12-27",
       "url": "https://www.coop.se/handla/sok/?q=4000339697908",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1738329670/cloud/430408.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1616,15 +1582,15 @@
       "brand": "Atrix",
       "size": 100.0,
       "unit": "ml",
-      "price": 33.95,
-      "compare_price": 339.5,
+      "price": 34.95,
+      "compare_price": 349.5,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Atrix 2 för 52 kr-2 för 52:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=4006000057194",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1687957561/cloud/284352.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1633,15 +1599,15 @@
       "brand": "Sprite",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112637953",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1713971524/cloud/348142.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1650,15 +1616,15 @@
       "brand": "Sprite zero",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112638875",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1713969539/cloud/348112.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1667,15 +1633,15 @@
       "brand": "Coca-Cola Zero Sugar",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112690767",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1765209067/cloud/575290.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1684,15 +1650,15 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696233",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781029074/cloud/702921.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1701,15 +1667,15 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696257",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781031258/cloud/703010.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1718,15 +1684,15 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696271",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781031282/cloud/703013.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1735,15 +1701,15 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696295",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781029088/cloud/702922.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1752,15 +1718,15 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696318",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781031286/cloud/703014.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1769,15 +1735,32 @@
       "brand": "Fanta",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696332",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781031297/cloud/703015.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
+      "query": ""
+    },
+    {
+      "store": "coop-126350",
+      "name": "Sprite Lemon-Lime",
+      "brand": "Sprite",
+      "size": 330.0,
+      "unit": "ml",
+      "price": 11.83,
+      "compare_price": 35.85,
+      "compare_unit": "l",
+      "offer": true,
+      "offer_text": "Läsk 3 för 25kr-3 för 25:-",
+      "valid_until": "2027-01-03",
+      "url": "https://www.coop.se/handla/sok/?q=5000112696370",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781031309/cloud/703017.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1786,15 +1769,15 @@
       "brand": "Sprite",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696394",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781172418/cloud/704706.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
@@ -1803,49 +1786,32 @@
       "brand": "Coca-Cola",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
       "url": "https://www.coop.se/handla/sok/?q=5000112696615",
       "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781029200/cloud/702930.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     },
     {
       "store": "coop-126350",
-      "name": "Coca-Cola Zero",
-      "brand": "Coca-Cola Zero Sugar",
+      "name": "Coca-Cola Vanilla",
+      "brand": "Coca-Cola",
       "size": 330.0,
       "unit": "ml",
-      "price": 11.31,
-      "compare_price": 34.27,
+      "price": 11.83,
+      "compare_price": 35.85,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Läsk 3 för 25kr-3 för 25:-",
       "valid_until": "2027-01-03",
-      "url": "https://www.coop.se/handla/sok/?q=5000112696677",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1792066424/cloud/765447.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
-      "query": ""
-    },
-    {
-      "store": "coop-126350",
-      "name": "Smörcroissant",
-      "brand": "Bonjour",
-      "size": 60.0,
-      "unit": "g",
-      "price": 10.36,
-      "compare_price": 172.67,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Kaffebröd 3 för 23kr-3 för 23:-",
-      "valid_until": "2026-12-06",
-      "url": "https://www.coop.se/handla/sok/?q=5413056040190",
-      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1705076377/cloud/318825.tiff",
-      "fetched_at": "2026-12-04T02:46:19+00:00",
+      "url": "https://www.coop.se/handla/sok/?q=5000112696653",
+      "image": "https://res.cloudinary.com/coopsverige/image/upload/v1781026076/cloud/702806.tiff",
+      "fetched_at": "2026-12-05T10:03:25+00:00",
       "query": ""
     }
   ]
