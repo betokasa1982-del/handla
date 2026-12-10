@@ -6,8 +6,8 @@
     "status": "ok",
     "stale": false,
     "error": "",
-    "fetched_at": "2026-12-09T14:06:51+00:00",
-    "checked_at": "2026-12-09T14:06:51+00:00",
+    "fetched_at": "2026-12-10T16:16:23+00:00",
+    "checked_at": "2026-12-10T16:16:23+00:00",
     "product_count": 105,
     "offer_count": 47
   },
@@ -26,7 +26,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101266070_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083457609_C1L1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -43,7 +43,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101266069_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083457593_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -60,7 +60,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101233933_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083443893_C1L1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -77,7 +77,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101205823_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083427299_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -94,7 +94,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101476218_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043002191_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -111,7 +111,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101187327_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041070390_C1L1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "mjölk"
     },
     {
@@ -128,7 +128,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101134149_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041062746_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -145,7 +145,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101291325_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07314320041036_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -162,7 +162,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101291327_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07314320041067_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -179,7 +179,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101134087_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041062708_C1L1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -196,7 +196,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101134176_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041062692_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -213,7 +213,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101291364_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07314320041098_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "bröd"
     },
     {
@@ -230,7 +230,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101836357_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043027781_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -247,7 +247,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101187348_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041072226_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -264,7 +264,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101716176_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043018772_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -281,7 +281,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101218667_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083434624_C1L1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -298,7 +298,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101718053_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043019113_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -315,7 +315,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101479129_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043002429_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ägg"
     },
     {
@@ -332,7 +332,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100235247_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042004714_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -349,7 +349,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100068089_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042002482_C1N1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -366,7 +366,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101326471_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07394269079116_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -383,7 +383,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101845037_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/04062300482425_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -400,7 +400,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101518528_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07350068296215_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -417,7 +417,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101542479_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310130013409_C1R1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "banan"
     },
     {
@@ -434,7 +434,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101544610_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310050001043_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -451,7 +451,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/100002676_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310760012896_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -468,7 +468,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101261204_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08711000530085_C1C1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -485,7 +485,7 @@
       "valid_until": "2027-01-17",
       "url": "https://www.hemkop.se/produkt/101669542_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043015207_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -502,7 +502,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101225750_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310050001982_C1L1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -519,7 +519,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101241262_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310731101666_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kaffe"
     },
     {
@@ -536,7 +536,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101358836_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083494987_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -553,7 +553,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101175576_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07350002404546_C1R1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -570,7 +570,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101284620_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08000139007095_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -587,7 +587,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100087978_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08076804215058_C1N1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -604,7 +604,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101332229_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083486920_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -621,7 +621,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101284490_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08000139910258_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "pasta"
     },
     {
@@ -638,7 +638,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101197477_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02340375400004_C1C1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ost"
     },
     {
@@ -655,7 +655,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100397679_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310861081005_C1R1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ost"
     },
     {
@@ -672,7 +672,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101817373_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07331494129971_C1C1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ost"
     },
     {
@@ -689,7 +689,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101255580_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359749500004_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ost"
     },
     {
@@ -706,7 +706,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101289159_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/05900820005764_C1C1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ost"
     },
     {
@@ -715,15 +715,15 @@
       "brand": "",
       "size": 160.0,
       "unit": "g",
-      "price": 46.95,
-      "compare_price": 46.95,
+      "price": 43.95,
+      "compare_price": 43.95,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101215340_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359738300004_C1C0_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -732,15 +732,15 @@
       "brand": "",
       "size": 80.0,
       "unit": "g",
-      "price": 39.95,
-      "compare_price": 39.95,
+      "price": 38.95,
+      "compare_price": 38.95,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100521259_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042002192_C1N0_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -749,15 +749,15 @@
       "brand": "",
       "size": 500.0,
       "unit": "g",
-      "price": 37.95,
-      "compare_price": 75.9,
+      "price": 39.95,
+      "compare_price": 79.9,
       "compare_unit": "kg",
       "offer": false,
       "offer_text": "",
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101267404_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042006459_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -774,7 +774,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100819651_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042002291_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -791,7 +791,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/100814709_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042002246_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -808,7 +808,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101829539_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042017363_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "tomat"
     },
     {
@@ -825,7 +825,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101488798_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043002528_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ris"
     },
     {
@@ -842,7 +842,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101488555_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043002498_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ris"
     },
     {
@@ -859,7 +859,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101352143_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/05410673005861_C1C1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ris"
     },
     {
@@ -876,7 +876,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101220577_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083435232_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ris"
     },
     {
@@ -893,7 +893,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101234821_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083444104_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "ris"
     },
     {
@@ -910,7 +910,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101222356_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083434723_C1C1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -927,7 +927,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101253220_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359634700007_C1L1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -944,7 +944,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101222270_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083434716_C1C1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -961,7 +961,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101253219_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359632700009_C1L1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -978,7 +978,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101266950_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083410956_C1C1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -995,7 +995,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101886883_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07300328041000_C1N1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "kyckling"
     },
     {
@@ -1012,7 +1012,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101244260_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083447860_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "smör"
     },
     {
@@ -1029,7 +1029,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101545068_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311870010970_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "smör"
     },
     {
@@ -1046,7 +1046,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101017267_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310865005250_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "smör"
     },
     {
@@ -1063,7 +1063,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101244335_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083447983_C1L1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "smör"
     },
     {
@@ -1080,7 +1080,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101270793_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311870652194_C1L1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "smör"
     },
     {
@@ -1097,7 +1097,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101842099_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043027798_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1114,7 +1114,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101308725_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/06414301054060_C1R1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1131,7 +1131,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101842101_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043027811_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1148,7 +1148,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101277192_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/06414301028184_C1R1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1165,7 +1165,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101232355_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083440694_C1L1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1182,7 +1182,7 @@
       "valid_until": "2027-01-17",
       "url": "https://www.hemkop.se/produkt/101225900_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083434402_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "toalettpapper"
     },
     {
@@ -1199,7 +1199,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101920539_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311070004212_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "hönö"
     },
     {
@@ -1216,7 +1216,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101920613_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311070004205_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "hönö"
     },
     {
@@ -1233,7 +1233,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101920669_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311070004229_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "hönö"
     },
     {
@@ -1250,7 +1250,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101894106_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07313636800016_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "hönö"
     },
     {
@@ -1267,7 +1267,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101232592_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083440489_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1284,7 +1284,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101222585_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083435973_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1301,7 +1301,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101244263_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083447891_C1L1_s04",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1318,7 +1318,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101206929_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310865085733_C1L1_s10",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1335,7 +1335,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101231503_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/06408432087868_C1N1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1352,7 +1352,7 @@
       "valid_until": "",
       "url": "https://www.hemkop.se/produkt/101222615_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083435966_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": "laktosfri mjölk"
     },
     {
@@ -1369,58 +1369,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101212667_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083430688_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Kycklingklubba Fryst",
-      "brand": "Garant",
-      "size": 1.0,
-      "unit": "kg",
-      "price": 39.95,
-      "compare_price": 39.95,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101273506_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083462214_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Smör Normalsaltat 80%",
-      "brand": "Valio",
-      "size": 500.0,
-      "unit": "g",
-      "price": 62.41,
-      "compare_price": 124.82,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101090926_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/06408432061233_C1R1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Präst Mellanlagrad 31%",
-      "brand": "Garant",
-      "size": 650.0,
-      "unit": "g",
-      "price": 94.0,
-      "compare_price": 94.0,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101802439_KG",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359778300002_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1437,24 +1386,58 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101887489_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02360533400004_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
       "store": "hemkop-4146",
-      "name": "Rökt Skinka Ekologiskt Skivad Smörgåspålägg",
-      "brand": "Garant Eko",
-      "size": 100.0,
+      "name": "Präst Mellanlagrad 31%",
+      "brand": "Garant",
+      "size": 650.0,
       "unit": "g",
-      "price": 30.23,
-      "compare_price": 302.3,
+      "price": 94.0,
+      "compare_price": 94.0,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "Klubbpris",
       "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101262976_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083457999_C1N1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "url": "https://www.hemkop.se/produkt/101802439_KG",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02359778300002_C1L1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Smör Normalsaltat 80%",
+      "brand": "Valio",
+      "size": 500.0,
+      "unit": "g",
+      "price": 62.41,
+      "compare_price": 124.82,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101090926_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/06408432061233_C1R1_s03",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Kycklingklubba Fryst",
+      "brand": "Garant",
+      "size": 1.0,
+      "unit": "kg",
+      "price": 39.95,
+      "compare_price": 39.95,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101273506_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083462214_C1N1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1471,75 +1454,24 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101288867_KG",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02379351800002_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
       "store": "hemkop-4146",
-      "name": "A Lily Bit Of Heaven Flytande Handtvål",
-      "brand": "Mevolution",
-      "size": 300.0,
-      "unit": "ml",
-      "price": 14.95,
-      "compare_price": 49.83,
+      "name": "Banana Split Glass",
+      "brand": "Dazzley",
+      "size": 0.9,
+      "unit": "l",
+      "price": 34.97,
+      "compare_price": 38.86,
       "compare_unit": "l",
       "offer": true,
       "offer_text": "Klubbpris",
       "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101339964_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083489365_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Casablanca Woods Flytande Handtvål",
-      "brand": "Mevolution",
-      "size": 300.0,
-      "unit": "ml",
-      "price": 14.95,
-      "compare_price": 49.83,
-      "compare_unit": "l",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101339963_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083489358_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Värmeljus 6h Paraffin",
-      "brand": "Fixa",
-      "size": 50.0,
-      "unit": "st",
-      "price": 52.95,
-      "compare_price": 1.06,
-      "compare_unit": "st",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101294197_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083475337_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Mozzarella",
-      "brand": "Granarolo",
-      "size": 125.0,
-      "unit": "g",
-      "price": 19.95,
-      "compare_price": 159.6,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101310072_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08002670004205_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "url": "https://www.hemkop.se/produkt/101259156_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041081198_C1L1_s03",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1556,92 +1488,24 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/100812738_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042004332_C1N1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
       "store": "hemkop-4146",
-      "name": "Vegoschnitzel Fryst",
-      "brand": "Anamma",
-      "size": 300.0,
+      "name": "Saffran Klass 1 Påse",
+      "brand": "Garant",
+      "size": 0.5,
       "unit": "g",
-      "price": 46.32,
-      "compare_price": 154.4,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101287807_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310240120189_C1N1_s03",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Maxi Night+ Wings Super Heavy Comfort Nattbinda",
-      "brand": "Libresse",
-      "size": 10.0,
-      "unit": "st",
-      "price": 27.95,
-      "compare_price": 2.8,
+      "price": 18.88,
+      "compare_price": 18.88,
       "compare_unit": "st",
       "offer": true,
-      "offer_text": "2 för Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101199591_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07322540576474_C1N1_s05",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Milk Lindor Mjölkchoklad Lindorkulor",
-      "brand": "Lindt",
-      "size": 137.0,
-      "unit": "g",
-      "price": 58.63,
-      "compare_price": 427.96,
-      "compare_unit": "kg",
-      "offer": true,
       "offer_text": "Klubbpris",
       "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101207378_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08003340098005_C1L0_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Nuggets Kyckling Frysta",
-      "brand": "Kronfågel",
-      "size": 440.0,
-      "unit": "g",
-      "price": 64.95,
-      "compare_price": 147.61,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101226447_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07300321372002_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Vetemjöl",
-      "brand": "Kungsörnen",
-      "size": 2.0,
-      "unit": "kg",
-      "price": 20.77,
-      "compare_price": 10.39,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101243524_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310130006029_C1N1_s06",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "url": "https://www.hemkop.se/produkt/101154625_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041064214_C1N1_s03",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1658,75 +1522,7 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101267405_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042006466_C1R1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Taco Boats Soft Original 8-pack",
-      "brand": "Old El Paso",
-      "size": 193.0,
-      "unit": "g",
-      "price": 21.95,
-      "compare_price": 113.73,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101240022_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08410076472588_C1L1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Krossade Tomater Örter",
-      "brand": "Garant",
-      "size": 390.0,
-      "unit": "g",
-      "price": 14.14,
-      "compare_price": 36.26,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101298472_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083476549_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Mild Naturell Yoghurt 3%",
-      "brand": "Garant",
-      "size": 1.0,
-      "unit": "kg",
-      "price": 15.95,
-      "compare_price": 15.95,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101302420_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083478284_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
-      "query": ""
-    },
-    {
-      "store": "hemkop-4146",
-      "name": "Bacon Rökt & Skivat",
-      "brand": "Garant",
-      "size": 140.0,
-      "unit": "g",
-      "price": 15.09,
-      "compare_price": 107.79,
-      "compare_unit": "kg",
-      "offer": true,
-      "offer_text": "Klubbpris",
-      "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101406133_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083497346_C1N1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1743,41 +1539,109 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/100816306_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042001683_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
       "store": "hemkop-4146",
-      "name": "Naturell Vannamei",
-      "brand": "Leröy",
-      "size": 220.0,
+      "name": "Hamburgare 4-pack Sverige",
+      "brand": "Garant",
+      "size": 452.0,
       "unit": "g",
-      "price": 73.77,
-      "compare_price": 335.32,
+      "price": 66.95,
+      "compare_price": 148.12,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "Klubbpris",
       "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101692668_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07317370106588_C1N1_s01",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "url": "https://www.hemkop.se/produkt/100942660_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340045502057_C1L1_s07",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
       "store": "hemkop-4146",
-      "name": "Stora Blåbär Odlade Frysta",
+      "name": "Julost Edamer 23%",
+      "brand": "Bonalpi",
+      "size": 850.0,
+      "unit": "g",
+      "price": 105.0,
+      "compare_price": 105.0,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101880726_KG",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/02338010200003_C1C1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Hallon Klass 1",
+      "brand": "",
+      "size": 125.0,
+      "unit": "g",
+      "price": 36.95,
+      "compare_price": 295.6,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101252609_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042000198_C1L1_s02",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Jordgubbar Frysta",
       "brand": "Garant",
       "size": 225.0,
       "unit": "g",
-      "price": 22.66,
-      "compare_price": 100.71,
+      "price": 20.77,
+      "compare_price": 92.31,
       "compare_unit": "kg",
       "offer": true,
       "offer_text": "Klubbpris",
       "valid_until": "2026-12-13",
-      "url": "https://www.hemkop.se/produkt/101821046_ST",
-      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311043025411_C1L1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "url": "https://www.hemkop.se/produkt/101174269_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041060322_C1L1_s04",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "A-fil Ekologisk 3%",
+      "brand": "Garant Eko",
+      "size": 1.0,
+      "unit": "kg",
+      "price": 17.95,
+      "compare_price": 17.95,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101184902_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07311041071953_C1L1_s04",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Milk Lindor Mjölkchoklad Lindorkulor",
+      "brand": "Lindt",
+      "size": 137.0,
+      "unit": "g",
+      "price": 58.63,
+      "compare_price": 427.96,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101207378_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08003340098005_C1L0_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     },
     {
@@ -1794,7 +1658,143 @@
       "valid_until": "2026-12-13",
       "url": "https://www.hemkop.se/produkt/101224591_ST",
       "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083435355_C1C1_s02",
-      "fetched_at": "2026-12-09T14:06:51+00:00",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Taco Boats Soft Original 8-pack",
+      "brand": "Old El Paso",
+      "size": 193.0,
+      "unit": "g",
+      "price": 21.95,
+      "compare_price": 113.73,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101240022_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08410076472588_C1L1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Vetemjöl",
+      "brand": "Kungsörnen",
+      "size": 2.0,
+      "unit": "kg",
+      "price": 20.77,
+      "compare_price": 10.39,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101243524_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310130006029_C1N1_s06",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Rökt Skinka Ekologiskt Skivad Smörgåspålägg",
+      "brand": "Garant Eko",
+      "size": 100.0,
+      "unit": "g",
+      "price": 30.23,
+      "compare_price": 302.3,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101262976_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083457999_C1N1_s03",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Vegoschnitzel Fryst",
+      "brand": "Anamma",
+      "size": 300.0,
+      "unit": "g",
+      "price": 46.32,
+      "compare_price": 154.4,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101287807_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07310240120189_C1N1_s03",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Värmeljus 6h Paraffin",
+      "brand": "Fixa",
+      "size": 50.0,
+      "unit": "st",
+      "price": 52.95,
+      "compare_price": 1.06,
+      "compare_unit": "st",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101294197_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083475337_C1N1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Krossade Tomater Örter",
+      "brand": "Garant",
+      "size": 390.0,
+      "unit": "g",
+      "price": 14.14,
+      "compare_price": 36.26,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101298472_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083476549_C1L1_s02",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "Mozzarella",
+      "brand": "Granarolo",
+      "size": 125.0,
+      "unit": "g",
+      "price": 19.95,
+      "compare_price": 159.6,
+      "compare_unit": "kg",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101310072_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/08002670004205_C1N1_s02",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
+      "query": ""
+    },
+    {
+      "store": "hemkop-4146",
+      "name": "A Lily Bit Of Heaven Flytande Handtvål",
+      "brand": "Mevolution",
+      "size": 300.0,
+      "unit": "ml",
+      "price": 14.95,
+      "compare_price": 49.83,
+      "compare_unit": "l",
+      "offer": true,
+      "offer_text": "Klubbpris",
+      "valid_until": "2026-12-13",
+      "url": "https://www.hemkop.se/produkt/101339964_ST",
+      "image": "https://assets.axfood.se/image/upload/f_auto,t_200/07340083489365_C1N1_s01",
+      "fetched_at": "2026-12-10T16:16:23+00:00",
       "query": ""
     }
   ]
