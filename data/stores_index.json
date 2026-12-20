@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:53:18+00:00",
+  "generated_at": "2026-12-20T08:53:44+00:00",
   "stores": [
     {
       "id": "coop-126500",
@@ -2319,8 +2319,8 @@
       "address": "Skärgårdsvägen 5, 13430 Gustavsberg",
       "postcode": "134 30",
       "city": "Gustavsberg",
-      "lat": 59.327494,
-      "lon": 18.392171,
+      "lat": 59.321615,
+      "lon": 18.500581,
       "home": "https://www.coop.se/butiker-erbjudanden/coop/coop-gustavsberg/",
       "prices": true,
       "offers": true
@@ -13036,6 +13036,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003909",
+      "chain": "ica",
+      "external_id": "1003909",
+      "name": "ICA Affären Örarna",
+      "address": "Brändövägen 4, 97597 Luleå",
+      "postcode": "975 97",
+      "city": "Luleå",
+      "lat": 65.70775,
+      "lon": 22.2363,
+      "home": "https://www.ica.se/butiker/nara/lulea/ica-affaren-orarna-1003909/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003601",
       "chain": "ica",
       "external_id": "1003601",
@@ -13106,6 +13120,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003641",
+      "chain": "ica",
+      "external_id": "1003641",
+      "name": "ICA Bonden",
+      "address": "Skånegatan 53, 11637 Stockholm",
+      "postcode": "116 37",
+      "city": "Stockholm",
+      "lat": 59.31208,
+      "lon": 18.07787,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-bonden-1003641/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004098",
       "chain": "ica",
       "external_id": "1004098",
@@ -13162,6 +13190,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004344",
+      "chain": "ica",
+      "external_id": "1004344",
+      "name": "ICA Dackehallen",
+      "address": "Storgatan 12, 34250 Vislanda",
+      "postcode": "342 50",
+      "city": "Vislanda",
+      "lat": 56.78717,
+      "lon": 14.44921,
+      "home": "https://www.ica.se/butiker/nara/alvesta/ica-nara-dackehallen-1004344/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003535",
+      "chain": "ica",
+      "external_id": "1003535",
+      "name": "ICA Dalastan",
+      "address": "Dalagatan 29, 11323 Stockholm",
+      "postcode": "113 23",
+      "city": "Stockholm",
+      "lat": 59.34371,
+      "lon": 18.04212,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-dalastan-1003535/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004146",
       "chain": "ica",
       "external_id": "1004146",
@@ -13186,6 +13242,20 @@
       "lat": 62.41013,
       "lon": 17.26802,
       "home": "https://www.ica.se/butiker/nara/sundsvall/ica-ettan-sundsvall-1003522/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004247",
+      "chain": "ica",
+      "external_id": "1004247",
+      "name": "ICA Focus",
+      "address": "Åvägen 42, 41251 Göteborg",
+      "postcode": "412 51",
+      "city": "Göteborg",
+      "lat": 57.69819,
+      "lon": 11.99314,
+      "home": "https://www.ica.se/butiker/kvantum/goteborg/ica-focus-1004247/",
       "prices": true,
       "offers": true
     },
@@ -13246,6 +13316,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004714",
+      "chain": "ica",
+      "external_id": "1004714",
+      "name": "ICA Gärdet, Rökubbsgatan",
+      "address": "Rökubbsgatan 4, 11559 Stockholm",
+      "postcode": "115 59",
+      "city": "Stockholm",
+      "lat": 59.34515,
+      "lon": 18.11056,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-gardet-rokubbsgatan-1004714/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004713",
       "chain": "ica",
       "external_id": "1004713",
@@ -13302,20 +13386,6 @@
       "offers": true
     },
     {
-      "id": "ica-1004700",
-      "chain": "ica",
-      "external_id": "1004700",
-      "name": "ICA Handelsboden, Tärnsjö",
-      "address": "Norra Storgatan 6, 74045 Tärnsjö",
-      "postcode": "740 45",
-      "city": "Tärnsjö",
-      "lat": 60.15449,
-      "lon": 16.9299,
-      "home": "https://www.ica.se/butiker/nara/heby/ica-handelsboden-tarnsjo-1004700/",
-      "prices": true,
-      "offers": true
-    },
-    {
       "id": "ica-1003930",
       "chain": "ica",
       "external_id": "1003930",
@@ -13340,6 +13410,20 @@
       "lat": 63.62362,
       "lon": 19.90794,
       "home": "https://www.ica.se/butiker/nara/umea/ica-hornan-hornefors-1003958/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004684",
+      "chain": "ica",
+      "external_id": "1004684",
+      "name": "ICA Jouren, Askersund",
+      "address": "Floragatan 14, 69632 Askersund",
+      "postcode": "696 32",
+      "city": "Askersund",
+      "lat": 58.88456,
+      "lon": 14.90597,
+      "home": "https://www.ica.se/butiker/supermarket/askersund/ica-jouren-askersund-1004684/",
       "prices": true,
       "offers": true
     },
@@ -13568,6 +13652,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004170",
+      "chain": "ica",
+      "external_id": "1004170",
+      "name": "ICA Kvantum Falkenberg",
+      "address": "Sandgatan 34, 31175 Falkenberg",
+      "postcode": "311 75",
+      "city": "Falkenberg",
+      "lat": 56.90392,
+      "lon": 12.48271,
+      "home": "https://www.ica.se/butiker/kvantum/falkenberg/ica-kvantum-falkenberg-1004170/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003412",
       "chain": "ica",
       "external_id": "1003412",
@@ -13736,20 +13834,6 @@
       "offers": true
     },
     {
-      "id": "ica-1004186",
-      "chain": "ica",
-      "external_id": "1004186",
-      "name": "ICA Kvantum Hjertberg",
-      "address": "Framnäsvägen 1, 53154 Lidköping",
-      "postcode": "531 54",
-      "city": "Lidköping",
-      "lat": 58.50819,
-      "lon": 13.14637,
-      "home": "https://www.ica.se/butiker/kvantum/lidkoping/ica-kvantum-hjertberg-1004186/",
-      "prices": true,
-      "offers": true
-    },
-    {
       "id": "ica-1109004",
       "chain": "ica",
       "external_id": "1109004",
@@ -13774,6 +13858,20 @@
       "lat": 57.59838,
       "lon": 11.95351,
       "home": "https://www.ica.se/butiker/kvantum/goteborg/ica-kvantum-hovas-1003932/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004221",
+      "chain": "ica",
+      "external_id": "1004221",
+      "name": "ICA Kvantum Huskvarna",
+      "address": "Rumlaborgsgatan 3, 56132 Huskvarna",
+      "postcode": "561 32",
+      "city": "Huskvarna",
+      "lat": 57.79059,
+      "lon": 14.27068,
+      "home": "https://www.ica.se/butiker/kvantum/jonkoping/ica-kvantum-huskvarna-1004221/",
       "prices": true,
       "offers": true
     },
@@ -14030,6 +14128,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004437",
+      "chain": "ica",
+      "external_id": "1004437",
+      "name": "ICA Kvantum Lidingö",
+      "address": "Agavägen 3, 18139 Lidingö",
+      "postcode": "181 39",
+      "city": "Lidingö",
+      "lat": 59.34951,
+      "lon": 18.14601,
+      "home": "https://www.ica.se/butiker/kvantum/lidingo/ica-kvantum-lidingo-1004437/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-13418",
       "chain": "ica",
       "external_id": "13418",
@@ -14170,6 +14282,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003391",
+      "chain": "ica",
+      "external_id": "1003391",
+      "name": "ICA Kvantum Malmborgs Tuna",
+      "address": "Tunavägen 39, 22363 Lund",
+      "postcode": "223 63",
+      "city": "Lund",
+      "lat": 55.70961,
+      "lon": 13.21653,
+      "home": "https://www.ica.se/butiker/kvantum/lund/ica-kvantum-malmborgs-tuna-1003391/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003786",
       "chain": "ica",
       "external_id": "1003786",
@@ -14180,20 +14306,6 @@
       "lat": 63.83205,
       "lon": 20.3295,
       "home": "https://www.ica.se/butiker/kvantum/umea/ica-kvantum-mariehem-1003786/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1004044",
-      "chain": "ica",
-      "external_id": "1004044",
-      "name": "ICA Kvantum Mariestad",
-      "address": "Viktoriagatan 20, 54233 Mariestad",
-      "postcode": "542 33",
-      "city": "Mariestad",
-      "lat": 58.70996,
-      "lon": 13.82784,
-      "home": "https://www.ica.se/butiker/kvantum/mariestad/ica-kvantum-mariestad-1004044/",
       "prices": true,
       "offers": true
     },
@@ -14394,6 +14506,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004021",
+      "chain": "ica",
+      "external_id": "1004021",
+      "name": "ICA Kvantum Sickla",
+      "address": "Siroccogatan 4, 13134 Nacka",
+      "postcode": "131 34",
+      "city": "Nacka",
+      "lat": 59.30558,
+      "lon": 18.12853,
+      "home": "https://www.ica.se/butiker/kvantum/nacka/ica-kvantum-sickla-1004021/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004360",
+      "chain": "ica",
+      "external_id": "1004360",
+      "name": "ICA Kvantum Sjöbo",
+      "address": "Östergatan 3, 27532 Sjöbo",
+      "postcode": "275 32",
+      "city": "Sjöbo",
+      "lat": 55.63071,
+      "lon": 13.70876,
+      "home": "https://www.ica.se/butiker/kvantum/sjobo/ica-kvantum-sjobo-1004360/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004002",
       "chain": "ica",
       "external_id": "1004002",
@@ -14562,6 +14702,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004593",
+      "chain": "ica",
+      "external_id": "1004593",
+      "name": "ICA Kvantum Teleborg",
+      "address": "Framtidsvägen 5, 35222 Växjö",
+      "postcode": "352 22",
+      "city": "Växjö",
+      "lat": 56.8576,
+      "lon": 14.82303,
+      "home": "https://www.ica.se/butiker/kvantum/vaxjo/ica-kvantum-teleborg-1004593/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003801",
       "chain": "ica",
       "external_id": "1003801",
@@ -14572,6 +14726,34 @@
       "lat": 58.1795,
       "lon": 13.95226,
       "home": "https://www.ica.se/butiker/kvantum/tidaholm/ica-kvantum-tidaholm-1003801/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004070",
+      "chain": "ica",
+      "external_id": "1004070",
+      "name": "ICA Kvantum Tomelilla",
+      "address": "Banmästaregatan 2, 27334 Tomelilla",
+      "postcode": "273 34",
+      "city": "Tomelilla",
+      "lat": 55.54585,
+      "lon": 13.94578,
+      "home": "https://www.ica.se/butiker/kvantum/tomelilla/ica-kvantum-tomelilla-1004070/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004090",
+      "chain": "ica",
+      "external_id": "1004090",
+      "name": "ICA Kvantum Tranemo",
+      "address": "Storgatan 32, 51434 Tranemo",
+      "postcode": "514 34",
+      "city": "Tranemo",
+      "lat": 57.48274,
+      "lon": 13.34969,
+      "home": "https://www.ica.se/butiker/kvantum/tranemo/ica-kvantum-tranemo-1004090/",
       "prices": true,
       "offers": true
     },
@@ -14684,6 +14866,20 @@
       "lat": 59.5352,
       "lon": 18.07839,
       "home": "https://www.ica.se/butiker/kvantum/vallentuna/ica-kvantum-vallentuna-1004501/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004573",
+      "chain": "ica",
+      "external_id": "1004573",
+      "name": "ICA Kvantum Vara",
+      "address": "Torggatan 48, 53450 Vara",
+      "postcode": "534 50",
+      "city": "Vara",
+      "lat": 58.25767,
+      "lon": 12.96039,
+      "home": "https://www.ica.se/butiker/kvantum/vara/ica-kvantum-vara-1004573/",
       "prices": true,
       "offers": true
     },
@@ -14814,6 +15010,20 @@
       "offers": true
     },
     {
+      "id": "ica-1131001",
+      "chain": "ica",
+      "external_id": "1131001",
+      "name": "ICA Kvantum Vårgårda",
+      "address": "Wallentinsvägen, 44737 Vårgårda",
+      "postcode": "447 37",
+      "city": "Vårgårda",
+      "lat": 58.03903,
+      "lon": 12.80467,
+      "home": "https://www.ica.se/butiker/kvantum/vargarda/ica-kvantum-vargarda-1131001/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003577",
       "chain": "ica",
       "external_id": "1003577",
@@ -14824,6 +15034,20 @@
       "lat": 55.44442,
       "lon": 13.80887,
       "home": "https://www.ica.se/butiker/kvantum/ystad/ica-kvantum-ystad-1003577/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003905",
+      "chain": "ica",
+      "external_id": "1003905",
+      "name": "ICA Kvantum Åhus",
+      "address": "Vallgatan 30, 29631 Åhus",
+      "postcode": "296 31",
+      "city": "Åhus",
+      "lat": 55.92838,
+      "lon": 14.29434,
+      "home": "https://www.ica.se/butiker/kvantum/kristianstad/ica-kvantum-ahus-1003905/",
       "prices": true,
       "offers": true
     },
@@ -14898,16 +15122,16 @@
       "offers": true
     },
     {
-      "id": "ica-1003940",
+      "id": "ica-1004464",
       "chain": "ica",
-      "external_id": "1003940",
-      "name": "ICA Lappkärrsberget",
-      "address": "Professorsslingan 15, 11417 Stockholm",
-      "postcode": "114 17",
-      "city": "Stockholm",
-      "lat": 59.36974,
-      "lon": 18.06307,
-      "home": "https://www.ica.se/butiker/nara/stockholm/ica-lappkarrsberget-1003940/",
+      "external_id": "1004464",
+      "name": "ICA Lönashult",
+      "address": "Boklövsvägen 30, 34253 Lönashult",
+      "postcode": "342 53",
+      "city": "Lönashult",
+      "lat": 56.64999,
+      "lon": 14.51302,
+      "home": "https://www.ica.se/butiker/nara/alvesta/ica-nara-tommys-livs-1004464/",
       "prices": true,
       "offers": true
     },
@@ -14922,6 +15146,20 @@
       "lat": 67.21101,
       "lon": 23.36697,
       "home": "https://www.ica.se/butiker/nara/pajala/ica-malmen-1004361/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004198",
+      "chain": "ica",
+      "external_id": "1004198",
+      "name": "ICA Matfocus, Slutarp",
+      "address": "Samuels gränd 1, 52172 Slutarp, Kinnarp",
+      "postcode": "521 72",
+      "city": "Slutarp, Kinnarp",
+      "lat": 58.08684,
+      "lon": 13.52188,
+      "home": "https://www.ica.se/butiker/nara/falkoping/ica-matfocus-slutarp-1004198/",
       "prices": true,
       "offers": true
     },
@@ -14978,6 +15216,20 @@
       "lat": 62.93013,
       "lon": 18.29238,
       "home": "https://www.ica.se/butiker/nara/kramfors/ica-nordingra-1003459/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003636",
+      "chain": "ica",
+      "external_id": "1003636",
+      "name": "ICA Nyckelby",
+      "address": "Kaggeholmsvägen 2, 17853 Ekerö",
+      "postcode": "178 53",
+      "city": "Ekerö",
+      "lat": 59.28722,
+      "lon": 17.71507,
+      "home": "https://www.ica.se/butiker/nara/ekero/ica-nyckelby-1003636/",
       "prices": true,
       "offers": true
     },
@@ -15094,6 +15346,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003650",
+      "chain": "ica",
+      "external_id": "1003650",
+      "name": "ICA Nära Almunge",
+      "address": "Lilla Väsby 110, 74197 Almunge",
+      "postcode": "741 97",
+      "city": "Almunge",
+      "lat": 59.86966,
+      "lon": 18.07121,
+      "home": "https://www.ica.se/butiker/nara/uppsala/ica-krysset-almunge-1003650/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004473",
       "chain": "ica",
       "external_id": "1004473",
@@ -15108,6 +15374,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003653",
+      "chain": "ica",
+      "external_id": "1003653",
+      "name": "ICA Nära Alsterhallen",
+      "address": "Storgatan 19, 36443 Alstermo",
+      "postcode": "364 43",
+      "city": "Alstermo",
+      "lat": 56.97558,
+      "lon": 15.64993,
+      "home": "https://www.ica.se/butiker/nara/uppvidinge/ica-nara-alsterhallen-1003653/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004117",
       "chain": "ica",
       "external_id": "1004117",
@@ -15118,6 +15398,20 @@
       "lat": 55.5906,
       "lon": 13.02742,
       "home": "https://www.ica.se/butiker/nara/malmo/ica-nara-amiralsgatan-malmo-1004117/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003902",
+      "chain": "ica",
+      "external_id": "1003902",
+      "name": "ICA Nära Anderslöv",
+      "address": "Norregatan 2, 23170 Anderslöv",
+      "postcode": "231 70",
+      "city": "Anderslöv",
+      "lat": 55.44002,
+      "lon": 13.31872,
+      "home": "https://www.ica.se/butiker/nara/trelleborg/ica-nara-anderslov-1003902/",
       "prices": true,
       "offers": true
     },
@@ -15206,6 +15500,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003948",
+      "chain": "ica",
+      "external_id": "1003948",
+      "name": "ICA Nära Arwidssons",
+      "address": "Norra Bohusvägen 1, 45760 Hällevadsholm",
+      "postcode": "457 60",
+      "city": "Hällevadsholm",
+      "lat": 58.58062,
+      "lon": 11.53625,
+      "home": "https://www.ica.se/butiker/nara/munkedal/ica-nara-arwidssons-1003948/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003457",
       "chain": "ica",
       "external_id": "1003457",
@@ -15216,6 +15524,20 @@
       "lat": 55.87913,
       "lon": 12.94074,
       "home": "https://www.ica.se/butiker/nara/landskrona/ica-nara-asmundtorp-1003457/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004174",
+      "chain": "ica",
+      "external_id": "1004174",
+      "name": "ICA Nära Axvall",
+      "address": "Bangatan 5, 53272 Axvall",
+      "postcode": "532 72",
+      "city": "Axvall",
+      "lat": 58.38758,
+      "lon": 13.57171,
+      "home": "https://www.ica.se/butiker/nara/skara/ica-nara-axvall-1004174/",
       "prices": true,
       "offers": true
     },
@@ -15286,6 +15608,20 @@
       "lat": 59.26961,
       "lon": 18.04972,
       "home": "https://www.ica.se/butiker/nara/stockholm/ica-nara-bandhagen-1003699/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004414",
+      "chain": "ica",
+      "external_id": "1004414",
+      "name": "ICA Nära Banér",
+      "address": "Banérgatan 3, 11456 Stockholm",
+      "postcode": "114 56",
+      "city": "Stockholm",
+      "lat": 59.33232,
+      "lon": 18.09076,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-nara-baner-1004414/",
       "prices": true,
       "offers": true
     },
@@ -15528,6 +15864,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003512",
+      "chain": "ica",
+      "external_id": "1003512",
+      "name": "ICA Nära Björknäs",
+      "address": "Björknäs Torg 25, 13240 Saltsjö-Boo",
+      "postcode": "132 40",
+      "city": "Saltsjö-Boo",
+      "lat": 59.31546,
+      "lon": 18.22911,
+      "home": "https://www.ica.se/butiker/nara/nacka/ica-nara-bjorknas-1003512/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003624",
       "chain": "ica",
       "external_id": "1003624",
@@ -15556,6 +15906,20 @@
       "offers": true
     },
     {
+      "id": "ica-1007010",
+      "chain": "ica",
+      "external_id": "1007010",
+      "name": "ICA Nära Björlanda",
+      "address": "Linas Lycka 2, 42359 Torslanda",
+      "postcode": "423 59",
+      "city": "Torslanda",
+      "lat": 57.7594,
+      "lon": 11.83239,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-bjorlanda-1007010/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003749",
       "chain": "ica",
       "external_id": "1003749",
@@ -15566,6 +15930,20 @@
       "lat": 56.04711,
       "lon": 12.71829,
       "home": "https://www.ica.se/butiker/nara/helsingborg/ica-nara-bjornen-1003749/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004708",
+      "chain": "ica",
+      "external_id": "1004708",
+      "name": "ICA Nära Björnrike",
+      "address": "Björnrike Centra, 84694 Björnrike",
+      "postcode": "846 94",
+      "city": "Björnrike",
+      "lat": 62.41761,
+      "lon": 13.94417,
+      "home": "https://www.ica.se/butiker/nara/harjedalen/ica-nara-bjornrike-1004708/",
       "prices": true,
       "offers": true
     },
@@ -15594,20 +15972,6 @@
       "lat": 65.34219,
       "lon": 17.58615,
       "home": "https://www.ica.se/butiker/nara/sorsele/ica-nara-blattnicksele-1003708/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1004712",
-      "chain": "ica",
-      "external_id": "1004712",
-      "name": "ICA Nära Blecktornet",
-      "address": "Ringvägen 120, 11661 Stockholm",
-      "postcode": "116 61",
-      "city": "Stockholm",
-      "lat": 59.30824,
-      "lon": 18.08059,
-      "home": "https://www.ica.se/butiker/nara/stockholm/ica-lansen-1004712/",
       "prices": true,
       "offers": true
     },
@@ -15696,6 +16060,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004311",
+      "chain": "ica",
+      "external_id": "1004311",
+      "name": "ICA Nära Bollebygd",
+      "address": "Gästgifvaretorget 1, 51736 Bollebygd",
+      "postcode": "517 36",
+      "city": "Bollebygd",
+      "lat": 57.66879,
+      "lon": 12.5714,
+      "home": "https://www.ica.se/butiker/nara/bollebygd/ica-nara-bollebygd-1004311/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003587",
       "chain": "ica",
       "external_id": "1003587",
@@ -15720,20 +16098,6 @@
       "lat": 64.8349,
       "lon": 15.08652,
       "home": "https://www.ica.se/butiker/nara/dorotea/borgafjallens-lanthandel-1003719/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1170011",
-      "chain": "ica",
-      "external_id": "1170011",
-      "name": "ICA Nära Borgen",
-      "address": "Aschebergsgatan 3, 25439 Helsingborg",
-      "postcode": "254 39",
-      "city": "Helsingborg",
-      "lat": 56.05667,
-      "lon": 12.6902,
-      "home": "https://www.ica.se/butiker/nara/helsingborg/ica-nara-borgen-1170011/",
       "prices": true,
       "offers": true
     },
@@ -15766,6 +16130,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004011",
+      "chain": "ica",
+      "external_id": "1004011",
+      "name": "ICA Nära Brantingstorg",
+      "address": "Brantingstorg 9 C, 75434 Uppsala",
+      "postcode": "754 34",
+      "city": "Uppsala",
+      "lat": 59.86835,
+      "lon": 17.67099,
+      "home": "https://www.ica.se/butiker/nara/uppsala/ica-nara-brantingstorg-1004011/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004126",
       "chain": "ica",
       "external_id": "1004126",
@@ -15780,6 +16158,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004212",
+      "chain": "ica",
+      "external_id": "1004212",
+      "name": "ICA Nära Brastad",
+      "address": "Hallindenvägen 16, 45430 Brastad",
+      "postcode": "454 30",
+      "city": "Brastad",
+      "lat": 58.3844,
+      "lon": 11.48142,
+      "home": "https://www.ica.se/butiker/nara/lysekil/ica-nara-brastad-1004212/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003705",
       "chain": "ica",
       "external_id": "1003705",
@@ -15790,6 +16182,34 @@
       "lat": 57.06256,
       "lon": 15.05156,
       "home": "https://www.ica.se/butiker/nara/vaxjo/ica-nara-braas-1003705/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004093",
+      "chain": "ica",
+      "external_id": "1004093",
+      "name": "ICA Nära Bredaryd",
+      "address": "Storgatan 8, 33371 Bredaryd",
+      "postcode": "333 71",
+      "city": "Bredaryd",
+      "lat": 57.17536,
+      "lon": 13.73708,
+      "home": "https://www.ica.se/butiker/nara/varnamo/ica-nara-bredaryd-1004093/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003726",
+      "chain": "ica",
+      "external_id": "1003726",
+      "name": "ICA Nära Bredbyn",
+      "address": "Köpmangatan 53, 89530 Bredbyn",
+      "postcode": "895 30",
+      "city": "Bredbyn",
+      "lat": 63.44771,
+      "lon": 18.1127,
+      "home": "https://www.ica.se/butiker/nara/ornskoldsvik/ica-nara-bredbyn-1003726/",
       "prices": true,
       "offers": true
     },
@@ -15818,6 +16238,34 @@
       "lat": 59.45095,
       "lon": 16.32107,
       "home": "https://www.ica.se/butiker/nara/eskilstuna/ica-nara-bron-1003998/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003729",
+      "chain": "ica",
+      "external_id": "1003729",
+      "name": "ICA Nära Brottbyhallen",
+      "address": "Karby Torg 7, 18670 Brottby",
+      "postcode": "186 70",
+      "city": "Brottby",
+      "lat": 59.56034,
+      "lon": 18.22681,
+      "home": "https://www.ica.se/butiker/nara/vallentuna/ica-nara-brottbyhallen-1003729/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004056",
+      "chain": "ica",
+      "external_id": "1004056",
+      "name": "ICA Nära Bräkne-Hoby",
+      "address": "Bräknevägen 24, 37261 Bräkne-Hoby",
+      "postcode": "372 61",
+      "city": "Bräkne-Hoby",
+      "lat": 56.22529,
+      "lon": 15.11593,
+      "home": "https://www.ica.se/butiker/nara/ronneby/ica-nara-brakne-hoby-1004056/",
       "prices": true,
       "offers": true
     },
@@ -15906,6 +16354,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004538",
+      "chain": "ica",
+      "external_id": "1004538",
+      "name": "ICA Nära Bärkehallen",
+      "address": "Bärkevägen 30, 77760 Söderbärke",
+      "postcode": "777 60",
+      "city": "Söderbärke",
+      "lat": 60.06964,
+      "lon": 15.55747,
+      "home": "https://www.ica.se/butiker/nara/smedjebacken/ica-nara-barkehallen-1004538/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004385",
       "chain": "ica",
       "external_id": "1004385",
@@ -15916,6 +16378,20 @@
       "lat": 63.82909,
       "lon": 20.26655,
       "home": "https://www.ica.se/butiker/nara/umea/ica-nara-bagen-1004385/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004073",
+      "chain": "ica",
+      "external_id": "1004073",
+      "name": "ICA Nära Böda",
+      "address": "Gamla Landsvägen 28, 38773 Löttorp",
+      "postcode": "387 73",
+      "city": "Löttorp",
+      "lat": 57.24195,
+      "lon": 17.06208,
+      "home": "https://www.ica.se/butiker/nara/borgholm/ica-nara-boda-1004073/",
       "prices": true,
       "offers": true
     },
@@ -15958,6 +16434,20 @@
       "lat": 58.92625,
       "lon": 14.43991,
       "home": "https://www.ica.se/butiker/nara/laxa/carlssons-livsmedel-1004085/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004047",
+      "chain": "ica",
+      "external_id": "1004047",
+      "name": "ICA Nära City",
+      "address": "Drottninggatan 46-48, 25221 Helsingborg",
+      "postcode": "252 21",
+      "city": "Helsingborg",
+      "lat": 56.04894,
+      "lon": 12.69086,
+      "home": "https://www.ica.se/butiker/nara/helsingborg/ica-nara-city-1004047/",
       "prices": true,
       "offers": true
     },
@@ -16018,6 +16508,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004710",
+      "chain": "ica",
+      "external_id": "1004710",
+      "name": "ICA Nära Dalstorp",
+      "address": "Ulricehamnsvägen 15, 51460 Dalstorp",
+      "postcode": "514 60",
+      "city": "Dalstorp",
+      "lat": 57.60348,
+      "lon": 13.51759,
+      "home": "https://www.ica.se/butiker/nara/tranemo/ica-nara-dalstorp-1004710/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004487",
+      "chain": "ica",
+      "external_id": "1004487",
+      "name": "ICA Nära Deje",
+      "address": "Älvdalsvägen 30, 66930 Deje",
+      "postcode": "669 30",
+      "city": "Deje",
+      "lat": 59.60416,
+      "lon": 13.46756,
+      "home": "https://www.ica.se/butiker/nara/forshaga/ica-nara-deje-1004487/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003728",
       "chain": "ica",
       "external_id": "1003728",
@@ -16046,6 +16564,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004217",
+      "chain": "ica",
+      "external_id": "1004217",
+      "name": "ICA Nära Djurgårdsgatan",
+      "address": "Djurgårdsgatan 16, 58229 Linköping",
+      "postcode": "582 29",
+      "city": "Linköping",
+      "lat": 58.40637,
+      "lon": 15.61689,
+      "home": "https://www.ica.se/butiker/nara/linkoping/ica-nara-djurgardsgatan-1004217/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004680",
       "chain": "ica",
       "external_id": "1004680",
@@ -16056,6 +16588,20 @@
       "lat": 59.30812,
       "lon": 18.69056,
       "home": "https://www.ica.se/butiker/nara/varmdo/ica-nara-djuro-1004680/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004480",
+      "chain": "ica",
+      "external_id": "1004480",
+      "name": "ICA Nära Dockstahallen",
+      "address": "Dockstavägen 24, 87033 Docksta",
+      "postcode": "870 33",
+      "city": "Docksta",
+      "lat": 63.05394,
+      "lon": 18.32821,
+      "home": "https://www.ica.se/butiker/nara/kramfors/dockstahallen-1004480/",
       "prices": true,
       "offers": true
     },
@@ -16158,6 +16704,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003980",
+      "chain": "ica",
+      "external_id": "1003980",
+      "name": "ICA Nära Duved",
+      "address": "Karolinervägen 21, 83771 Duved",
+      "postcode": "837 71",
+      "city": "Duved",
+      "lat": 63.39241,
+      "lon": 12.91435,
+      "home": "https://www.ica.se/butiker/nara/are/ica-nara-duved-1003980/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004135",
+      "chain": "ica",
+      "external_id": "1004135",
+      "name": "ICA Nära Dyröboden",
+      "address": "Hamnvägen 46, 47143 Dyrön",
+      "postcode": "471 43",
+      "city": "Dyrön",
+      "lat": 57.92698,
+      "lon": 11.61191,
+      "home": "https://www.ica.se/butiker/nara/tjorn/ica-nara-dyroboden-1004135/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004160",
       "chain": "ica",
       "external_id": "1004160",
@@ -16200,6 +16774,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004249",
+      "chain": "ica",
+      "external_id": "1004249",
+      "name": "ICA Nära Eko",
+      "address": "Irisgatan 80, 70353 Örebro",
+      "postcode": "703 53",
+      "city": "Örebro",
+      "lat": 59.29307,
+      "lon": 15.16927,
+      "home": "https://www.ica.se/butiker/nara/orebro/ica-nara-eko-1004249/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004156",
+      "chain": "ica",
+      "external_id": "1004156",
+      "name": "ICA Nära Enebytorg",
+      "address": "Alvägen 22, 18248 Enebyberg",
+      "postcode": "182 48",
+      "city": "Enebyberg",
+      "lat": 59.4325,
+      "lon": 18.03895,
+      "home": "https://www.ica.se/butiker/nara/danderyd/ica-nara-enebytorg-1004156/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003510",
       "chain": "ica",
       "external_id": "1003510",
@@ -16210,6 +16812,20 @@
       "lat": 59.25152,
       "lon": 17.52463,
       "home": "https://www.ica.se/butiker/nara/sodertalje/ica-enhorna-sodertalje-1003510/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004215",
+      "chain": "ica",
+      "external_id": "1004215",
+      "name": "ICA Nära Essingen",
+      "address": "Disponentgatan 6, 11261 Stockholm",
+      "postcode": "112 61",
+      "city": "Stockholm",
+      "lat": 59.32495,
+      "lon": 18.00773,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-nara-essingen-1004215/",
       "prices": true,
       "offers": true
     },
@@ -16242,6 +16858,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003795",
+      "chain": "ica",
+      "external_id": "1003795",
+      "name": "ICA Nära Fiskebäck",
+      "address": "Mungårdsgatan 21, 42653 Västra Frölunda",
+      "postcode": "426 53",
+      "city": "Västra Frölunda",
+      "lat": 57.65592,
+      "lon": 11.87649,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-fiskeback-1003795/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004179",
       "chain": "ica",
       "external_id": "1004179",
@@ -16252,6 +16882,20 @@
       "lat": 65.819,
       "lon": 15.08479,
       "home": "https://www.ica.se/butiker/nara/storuman/fjallboden-hemavan-1004179/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003799",
+      "chain": "ica",
+      "external_id": "1003799",
+      "name": "ICA Nära Flamman, Linköping",
+      "address": "Hjulsbrovägen 43, 58935 Linköping",
+      "postcode": "589 35",
+      "city": "Linköping",
+      "lat": 58.37548,
+      "lon": 15.70867,
+      "home": "https://www.ica.se/butiker/nara/linkoping/ica-nara-flamman-linkoping-1003799/",
       "prices": true,
       "offers": true
     },
@@ -16284,20 +16928,6 @@
       "offers": true
     },
     {
-      "id": "ica-1004180",
-      "chain": "ica",
-      "external_id": "1004180",
-      "name": "ICA Nära Flärke",
-      "address": "Flärke 140, 89693 Gideå",
-      "postcode": "896 93",
-      "city": "Gideå",
-      "lat": 63.57687,
-      "lon": 19.02425,
-      "home": "https://www.ica.se/butiker/nara/ornskoldsvik/ica-nara-flarke-1004180/",
-      "prices": true,
-      "offers": true
-    },
-    {
       "id": "ica-1004182",
       "chain": "ica",
       "external_id": "1004182",
@@ -16322,20 +16952,6 @@
       "lat": 60.20726,
       "lon": 16.30873,
       "home": "https://www.ica.se/butiker/nara/avesta/ica-nara-fors-1004013/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1004184",
-      "chain": "ica",
-      "external_id": "1004184",
-      "name": "ICA Nära Forsa",
-      "address": "Lundvägen 35, 82462 Forsa",
-      "postcode": "824 62",
-      "city": "Forsa",
-      "lat": 61.71915,
-      "lon": 16.97001,
-      "home": "https://www.ica.se/butiker/nara/hudiksvall/ica-nara-forsa-1004184/",
       "prices": true,
       "offers": true
     },
@@ -16396,6 +17012,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004474",
+      "chain": "ica",
+      "external_id": "1004474",
+      "name": "ICA Nära Fränsta",
+      "address": "Fränstavägen 244, 84172 Fränsta",
+      "postcode": "841 72",
+      "city": "Fränsta",
+      "lat": 62.49803,
+      "lon": 16.17373,
+      "home": "https://www.ica.se/butiker/nara/ange/ica-nara-fransta-1004474/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004416",
       "chain": "ica",
       "external_id": "1004416",
@@ -16434,6 +17064,20 @@
       "lat": 63.17296,
       "lon": 14.60046,
       "home": "https://www.ica.se/butiker/nara/ostersund/ica-nara-froson-1004199/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003670",
+      "chain": "ica",
+      "external_id": "1003670",
+      "name": "ICA Nära Furuviks",
+      "address": "Råsundavägen 115, 16950 Solna",
+      "postcode": "169 50",
+      "city": "Solna",
+      "lat": 59.36511,
+      "lon": 17.99442,
+      "home": "https://www.ica.se/butiker/nara/solna/ica-nara-furuviks-1003670/",
       "prices": true,
       "offers": true
     },
@@ -16480,6 +17124,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004207",
+      "chain": "ica",
+      "external_id": "1004207",
+      "name": "ICA Nära Gagnefhallen",
+      "address": "Tyskens Väg 2, 78530 Gagnef",
+      "postcode": "785 30",
+      "city": "Gagnef",
+      "lat": 60.59523,
+      "lon": 15.08223,
+      "home": "https://www.ica.se/butiker/nara/gagnef/ica-nara-gagnefhallen-1004207/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004308",
       "chain": "ica",
       "external_id": "1004308",
@@ -16490,6 +17148,20 @@
       "lat": 55.60385,
       "lon": 12.99805,
       "home": "https://www.ica.se/butiker/nara/malmo/ica-nara-gamla-vaster-1004308/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004401",
+      "chain": "ica",
+      "external_id": "1004401",
+      "name": "ICA Nära Ge-Ma Livs",
+      "address": "Stationsvägen 2, 27172 Köpingebro",
+      "postcode": "271 72",
+      "city": "Köpingebro",
+      "lat": 55.45626,
+      "lon": 13.93773,
+      "home": "https://www.ica.se/butiker/nara/ystad/ica-nara-ge-ma-livs-1004401/",
       "prices": true,
       "offers": true
     },
@@ -16522,6 +17194,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003957",
+      "chain": "ica",
+      "external_id": "1003957",
+      "name": "ICA Nära Glava",
+      "address": "Sälgen, 67197 Glava",
+      "postcode": "671 97",
+      "city": "Glava",
+      "lat": 59.54831,
+      "lon": 12.56385,
+      "home": "https://www.ica.se/butiker/nara/arvika/ica-nara-glava-1003957/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004078",
       "chain": "ica",
       "external_id": "1004078",
@@ -16546,6 +17232,20 @@
       "lat": 59.42957,
       "lon": 16.87822,
       "home": "https://www.ica.se/butiker/nara/strangnas/ica-nara-granbecks-livs-1004220/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003858",
+      "chain": "ica",
+      "external_id": "1003858",
+      "name": "ICA Nära Grangärde",
+      "address": "Gamla vägen 31, 77013 Grangärde",
+      "postcode": "770 13",
+      "city": "Grangärde",
+      "lat": 60.26222,
+      "lon": 14.97771,
+      "home": "https://www.ica.se/butiker/nara/ludvika/ica-nara-grangarde-1003858/",
       "prices": true,
       "offers": true
     },
@@ -16802,6 +17502,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004491",
+      "chain": "ica",
+      "external_id": "1004491",
+      "name": "ICA Nära Haga",
+      "address": "Pilgatan 20, 41122 Göteborg",
+      "postcode": "411 22",
+      "city": "Göteborg",
+      "lat": 57.69731,
+      "lon": 11.95906,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-haga-1004491/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003976",
       "chain": "ica",
       "external_id": "1003976",
@@ -16998,6 +17712,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003926",
+      "chain": "ica",
+      "external_id": "1003926",
+      "name": "ICA Nära Hillerström",
+      "address": "Olebyn, 66196 Långserud",
+      "postcode": "661 96",
+      "city": "Långserud",
+      "lat": 59.27341,
+      "lon": 12.66071,
+      "home": "https://www.ica.se/butiker/nara/saffle/ica-nara-hillerstrom-1003926/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003995",
       "chain": "ica",
       "external_id": "1003995",
@@ -17026,16 +17754,16 @@
       "offers": true
     },
     {
-      "id": "ica-1003934",
+      "id": "ica-1004210",
       "chain": "ica",
-      "external_id": "1003934",
-      "name": "ICA Nära Horred",
-      "address": "Varbergsvägen 436, 51930 Horred",
-      "postcode": "519 30",
-      "city": "Horred",
-      "lat": 57.35228,
-      "lon": 12.47331,
-      "home": "https://www.ica.se/butiker/nara/mark/ica-nara-horred-1003934/",
+      "external_id": "1004210",
+      "name": "ICA Nära Hjärtat",
+      "address": "Stora Vägen 2, 50771 Gånghester",
+      "postcode": "507 71",
+      "city": "Gånghester",
+      "lat": 57.69799,
+      "lon": 13.02603,
+      "home": "https://www.ica.se/butiker/nara/boras/ica-nara-hjartat-1004210/",
       "prices": true,
       "offers": true
     },
@@ -17092,6 +17820,20 @@
       "lat": 57.72142,
       "lon": 12.97993,
       "home": "https://www.ica.se/butiker/nara/boras/ica-nara-hulta-1004312/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004366",
+      "chain": "ica",
+      "external_id": "1004366",
+      "name": "ICA Nära Hultsfred",
+      "address": "Vagngatan 4, 57734 Hultsfred",
+      "postcode": "577 34",
+      "city": "Hultsfred",
+      "lat": 57.49753,
+      "lon": 15.85358,
+      "home": "https://www.ica.se/butiker/nara/hultsfred/ica-nara-hultsfred-1004366/",
       "prices": true,
       "offers": true
     },
@@ -17236,6 +17978,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003946",
+      "chain": "ica",
+      "external_id": "1003946",
+      "name": "ICA Nära Höviksnäs",
+      "address": "Höviksnäsvägen 2, 47170 Höviksnäs",
+      "postcode": "471 70",
+      "city": "Höviksnäs",
+      "lat": 58.0381,
+      "lon": 11.7341,
+      "home": "https://www.ica.se/butiker/nara/tjorn/ica-nara-hoviksnas-1003946/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003965",
       "chain": "ica",
       "external_id": "1003965",
@@ -17246,6 +18002,20 @@
       "lat": 61.88994,
       "lon": 12.8332,
       "home": "https://www.ica.se/butiker/nara/alvdalen/ica-nara-idre-fjall-1003965/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004313",
+      "chain": "ica",
+      "external_id": "1004313",
+      "name": "ICA Nära Iggesund",
+      "address": "Centralgatan 9, 82530 Iggesund",
+      "postcode": "825 30",
+      "city": "Iggesund",
+      "lat": 61.64237,
+      "lon": 17.07456,
+      "home": "https://www.ica.se/butiker/nara/hudiksvall/ica-nara-iggesund-1004313/",
       "prices": true,
       "offers": true
     },
@@ -17306,16 +18076,16 @@
       "offers": true
     },
     {
-      "id": "ica-1004369",
+      "id": "ica-1003908",
       "chain": "ica",
-      "external_id": "1004369",
-      "name": "ICA Nära Jonstorp",
-      "address": "Jonstorpsvägen 42, 26371 Jonstorp",
-      "postcode": "263 71",
-      "city": "Jonstorp",
-      "lat": 56.22729,
-      "lon": 12.67489,
-      "home": "https://www.ica.se/butiker/nara/hoganas/ica-nara-jonstorp-1004369/",
+      "external_id": "1003908",
+      "name": "ICA Nära Jonssons Livs",
+      "address": "Byvägen 55, 92493 Gargnäs",
+      "postcode": "924 93",
+      "city": "Gargnäs",
+      "lat": 65.30812,
+      "lon": 17.96583,
+      "home": "https://www.ica.se/butiker/nara/sorsele/ica-nara-jonssons-livs-1003908/",
       "prices": true,
       "offers": true
     },
@@ -17362,6 +18132,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004475",
+      "chain": "ica",
+      "external_id": "1004475",
+      "name": "ICA Nära Jägaren, Lund",
+      "address": "Nöbbelövs torg 9, 22638 Lund",
+      "postcode": "226 38",
+      "city": "Lund",
+      "lat": 55.72799,
+      "lon": 13.17527,
+      "home": "https://www.ica.se/butiker/nara/lund/ica-nara-jagaren-lund-1004475/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003750",
       "chain": "ica",
       "external_id": "1003750",
@@ -17372,6 +18156,20 @@
       "lat": 60.71569,
       "lon": 16.59535,
       "home": "https://www.ica.se/butiker/nara/sandviken/ica-nara-jarbo-1003750/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004314",
+      "chain": "ica",
+      "external_id": "1004314",
+      "name": "ICA Nära Järvastaden",
+      "address": "Brogatan 1, 17441 Sundbyberg",
+      "postcode": "174 41",
+      "city": "Sundbyberg",
+      "lat": 59.38198,
+      "lon": 17.97873,
+      "home": "https://www.ica.se/butiker/nara/sundbyberg/ica-nara-jarvastaden-1004314/",
       "prices": true,
       "offers": true
     },
@@ -17414,6 +18212,20 @@
       "lat": 57.98451,
       "lon": 11.83093,
       "home": "https://www.ica.se/butiker/nara/stenungsund/ica-nara-jorlanda-1004018/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004022",
+      "chain": "ica",
+      "external_id": "1004022",
+      "name": "ICA Nära Kall",
+      "address": "Kall Västgård 10, 83793 Järpen",
+      "postcode": "837 93",
+      "city": "Järpen",
+      "lat": 63.47262,
+      "lon": 13.23335,
+      "home": "https://www.ica.se/butiker/nara/are/ica-nara-kall-1004022/",
       "prices": true,
       "offers": true
     },
@@ -17614,6 +18426,48 @@
       "offers": true
     },
     {
+      "id": "ica-1003739",
+      "chain": "ica",
+      "external_id": "1003739",
+      "name": "ICA Nära Kode",
+      "address": "Kodevägen 11-13, 44260 Kode",
+      "postcode": "442 60",
+      "city": "Kode",
+      "lat": 57.94288,
+      "lon": 11.85098,
+      "home": "https://www.ica.se/butiker/nara/kungalv/ica-nara-kode-1003739/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004203",
+      "chain": "ica",
+      "external_id": "1004203",
+      "name": "ICA Nära Kometen, Osby",
+      "address": "Kristianstadsgatan 15, 28345 Osby",
+      "postcode": "283 45",
+      "city": "Osby",
+      "lat": 56.37728,
+      "lon": 14.00727,
+      "home": "https://www.ica.se/butiker/nara/osby/ica-nara-kometen-1004203/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004052",
+      "chain": "ica",
+      "external_id": "1004052",
+      "name": "ICA Nära Kometen, Visby",
+      "address": "Siriusgatan 2, 62141 Visby",
+      "postcode": "621 41",
+      "city": "Visby",
+      "lat": 57.64704,
+      "lon": 18.31063,
+      "home": "https://www.ica.se/butiker/nara/gotland/ica-nara-kometen-1004052/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004020",
       "chain": "ica",
       "external_id": "1004020",
@@ -17680,6 +18534,20 @@
       "lat": 57.32042,
       "lon": 15.57564,
       "home": "https://www.ica.se/butiker/nara/hultsfred/ica-nara-krysset-virserum-1003797/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003499",
+      "chain": "ica",
+      "external_id": "1003499",
+      "name": "ICA Nära Kubiken",
+      "address": "Fridhemsgatan 79, 85462 Sundsvall",
+      "postcode": "854 62",
+      "city": "Sundsvall",
+      "lat": 62.37732,
+      "lon": 17.34674,
+      "home": "https://www.ica.se/butiker/nara/sundsvall/ica-nara-kubiken-1003499/",
       "prices": true,
       "offers": true
     },
@@ -17908,6 +18776,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004196",
+      "chain": "ica",
+      "external_id": "1004196",
+      "name": "ICA Nära Laxen",
+      "address": "Sölvesborgsvägen 34, 37530 Mörrum",
+      "postcode": "375 30",
+      "city": "Mörrum",
+      "lat": 56.19224,
+      "lon": 14.74658,
+      "home": "https://www.ica.se/butiker/nara/karlshamn/ica-nara-laxen-1004196/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003489",
       "chain": "ica",
       "external_id": "1003489",
@@ -18048,6 +18930,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003538",
+      "chain": "ica",
+      "external_id": "1003538",
+      "name": "ICA Nära Lindås",
+      "address": "Södra Lindåsgatan 25, 36142 Lindås",
+      "postcode": "361 42",
+      "city": "Lindås",
+      "lat": 56.61686,
+      "lon": 15.56838,
+      "home": "https://www.ica.se/butiker/nara/emmaboda/ica-nara-lindas-1003538/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1123001",
+      "chain": "ica",
+      "external_id": "1123001",
+      "name": "ICA Nära Linnégatan",
+      "address": "Linnégatan 41, 41308 Göteborg",
+      "postcode": "413 08",
+      "city": "Göteborg",
+      "lat": 57.69387,
+      "lon": 11.95188,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-linnegatan-1123001/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004430",
       "chain": "ica",
       "external_id": "1004430",
@@ -18146,6 +19056,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004566",
+      "chain": "ica",
+      "external_id": "1004566",
+      "name": "ICA Nära Lombolo",
+      "address": "Forskarevägen 6, 98144 Kiruna",
+      "postcode": "981 44",
+      "city": "Kiruna",
+      "lat": 67.8396,
+      "lon": 20.2675,
+      "home": "https://www.ica.se/butiker/nara/kiruna/ica-nara-lombolo-1004566/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1048010",
+      "chain": "ica",
+      "external_id": "1048010",
+      "name": "ICA Nära Lorensborg",
+      "address": "Lorensborgsgatan 8, 21761 Malmö",
+      "postcode": "217 61",
+      "city": "Malmö",
+      "lat": 55.58644,
+      "lon": 12.98235,
+      "home": "https://www.ica.se/butiker/nara/malmo/ica-nara-lorensborg-1048010/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003886",
       "chain": "ica",
       "external_id": "1003886",
@@ -18184,6 +19122,34 @@
       "lat": 59.66937,
       "lon": 18.04851,
       "home": "https://www.ica.se/butiker/nara/sigtuna/ica-nara-lunda-livs-1003975/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004701",
+      "chain": "ica",
+      "external_id": "1004701",
+      "name": "ICA Nära Lunda handel, Heby",
+      "address": "Huddunge Lunda, 74492 Huddungeby",
+      "postcode": "744 92",
+      "city": "Huddungeby",
+      "lat": 60.04918,
+      "lon": 16.98073,
+      "home": "https://www.ica.se/butiker/nara/heby/ica-nara-lunda-handel-heby-1004701/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003915",
+      "chain": "ica",
+      "external_id": "1003915",
+      "name": "ICA Nära Lundbergs",
+      "address": "Storgatan 8, 57032 Hjältevad",
+      "postcode": "570 32",
+      "city": "Hjältevad",
+      "lat": 57.62893,
+      "lon": 15.34323,
+      "home": "https://www.ica.se/butiker/nara/eksjo/ica-nara-lundbergs-1003915/",
       "prices": true,
       "offers": true
     },
@@ -18314,16 +19280,16 @@
       "offers": true
     },
     {
-      "id": "ica-1004188",
+      "id": "ica-1004465",
       "chain": "ica",
-      "external_id": "1004188",
-      "name": "ICA Nära Löddeköpinge",
-      "address": "Barsebäcksvägen 60, 24630 Löddeköpinge",
-      "postcode": "246 30",
-      "city": "Löddeköpinge",
-      "lat": 55.75829,
-      "lon": 13.00629,
-      "home": "https://www.ica.se/butiker/nara/kavlinge/ica-nara-loddekopinge-1004188/",
+      "external_id": "1004465",
+      "name": "ICA Nära Lönsboda",
+      "address": "Bredgatan 1, 28371 Lönsboda",
+      "postcode": "283 71",
+      "city": "Lönsboda",
+      "lat": 56.39741,
+      "lon": 14.32106,
+      "home": "https://www.ica.se/butiker/nara/osby/ica-nara-lonsboda-1004465/",
       "prices": true,
       "offers": true
     },
@@ -18440,6 +19406,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004572",
+      "chain": "ica",
+      "external_id": "1004572",
+      "name": "ICA Nära Mathörnan, Mariannelund",
+      "address": "Lingströmsgatan 4, 59897 Mariannelund",
+      "postcode": "598 97",
+      "city": "Mariannelund",
+      "lat": 57.61603,
+      "lon": 15.57228,
+      "home": "https://www.ica.se/butiker/nara/eksjo/ica-nara-mathornan-mariannelund-1004572/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004574",
+      "chain": "ica",
+      "external_id": "1004574",
+      "name": "ICA Nära Matkassen, Lödöse",
+      "address": "Centrum, 46371 Lödöse",
+      "postcode": "463 71",
+      "city": "Lödöse",
+      "lat": 58.03301,
+      "lon": 12.15341,
+      "home": "https://www.ica.se/butiker/nara/lilla-edet/ica-nara-matkassen-lodose-1004574/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004059",
       "chain": "ica",
       "external_id": "1004059",
@@ -18510,6 +19504,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003494",
+      "chain": "ica",
+      "external_id": "1003494",
+      "name": "ICA Nära Munkedalshallen",
+      "address": "Stationsvägen 2, 45530 Munkedal",
+      "postcode": "455 30",
+      "city": "Munkedal",
+      "lat": 58.46607,
+      "lon": 11.67496,
+      "home": "https://www.ica.se/butiker/nara/munkedal/ica-nara-munkedalshallen-1003494/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004168",
       "chain": "ica",
       "external_id": "1004168",
@@ -18566,6 +19574,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004153",
+      "chain": "ica",
+      "external_id": "1004153",
+      "name": "ICA Nära Mörsil",
+      "address": "Kyrkvägen 23, 83741 Mörsil",
+      "postcode": "837 41",
+      "city": "Mörsil",
+      "lat": 63.30975,
+      "lon": 13.61468,
+      "home": "https://www.ica.se/butiker/nara/are/ica-nara-morsil-1004153/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004285",
       "chain": "ica",
       "external_id": "1004285",
@@ -18608,6 +19630,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004108",
+      "chain": "ica",
+      "external_id": "1004108",
+      "name": "ICA Nära Norrmalm",
+      "address": "Gustav Adolfs gata 6, 54149 Skövde",
+      "postcode": "541 49",
+      "city": "Skövde",
+      "lat": 58.39679,
+      "lon": 13.84697,
+      "home": "https://www.ica.se/butiker/nara/skovde/ica-nara-norrmalm-1004108/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004500",
       "chain": "ica",
       "external_id": "1004500",
@@ -18618,6 +19654,34 @@
       "lat": 64.59767,
       "lon": 18.70416,
       "home": "https://www.ica.se/butiker/nara/lycksele/ica-nara-norrmalm-1004500/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003536",
+      "chain": "ica",
+      "external_id": "1003536",
+      "name": "ICA Nära Norrviken",
+      "address": "Stationsallén 2, 19270 Sollentuna",
+      "postcode": "192 70",
+      "city": "Sollentuna",
+      "lat": 59.4586,
+      "lon": 17.92305,
+      "home": "https://www.ica.se/butiker/nara/sollentuna/ica-nara-norrviken-1003536/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004200",
+      "chain": "ica",
+      "external_id": "1004200",
+      "name": "ICA Nära Nya Varvet",
+      "address": "Starbåtsgatan 1, 42671 Västra Frölunda",
+      "postcode": "426 71",
+      "city": "Västra Frölunda",
+      "lat": 57.67979,
+      "lon": 11.88921,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-nya-varvet-1004200/",
       "prices": true,
       "offers": true
     },
@@ -18706,16 +19770,16 @@
       "offers": true
     },
     {
-      "id": "ica-1004337",
+      "id": "ica-1004345",
       "chain": "ica",
-      "external_id": "1004337",
-      "name": "ICA Nära Nättran",
-      "address": "Havsgårdsvägen 2, 37330 Nättraby",
-      "postcode": "373 30",
-      "city": "Nättraby",
-      "lat": 56.19944,
-      "lon": 15.53585,
-      "home": "https://www.ica.se/butiker/nara/karlskrona/ica-nara-nattran-1004337/",
+      "external_id": "1004345",
+      "name": "ICA Nära Olofssons Lanthandel",
+      "address": "Lillpitevägen 548, 94692 Lillpite",
+      "postcode": "946 92",
+      "city": "Lillpite",
+      "lat": 65.37172,
+      "lon": 21.15573,
+      "home": "https://www.ica.se/butiker/nara/pitea/ica-nara-olofssons-lanthandel-1004345/",
       "prices": true,
       "offers": true
     },
@@ -18758,6 +19822,20 @@
       "lat": 64.41891,
       "lon": 16.0087,
       "home": "https://www.ica.se/butiker/nara/dorotea/ica-nara-ormsjodalen-1003502/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003599",
+      "chain": "ica",
+      "external_id": "1003599",
+      "name": "ICA Nära Ornäs",
+      "address": "Kolstigen 1, 78477 Borlänge",
+      "postcode": "784 77",
+      "city": "Borlänge",
+      "lat": 60.50864,
+      "lon": 15.54161,
+      "home": "https://www.ica.se/butiker/nara/borlange/ica-nara-ornas-1003599/",
       "prices": true,
       "offers": true
     },
@@ -18814,6 +19892,34 @@
       "lat": 63.21535,
       "lon": 13.05019,
       "home": "https://www.ica.se/butiker/nara/are/ica-nara-ottsjo-bua-1004355/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004470",
+      "chain": "ica",
+      "external_id": "1004470",
+      "name": "ICA Nära Ovrells",
+      "address": "Förstamajgatan 5, 41510 Göteborg",
+      "postcode": "415 10",
+      "city": "Göteborg",
+      "lat": 57.75742,
+      "lon": 12.03641,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-ovrells-1004470/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003682",
+      "chain": "ica",
+      "external_id": "1003682",
+      "name": "ICA Nära Oxie",
+      "address": "Oxie Kyrkoväg 212, 23834 Oxie",
+      "postcode": "238 34",
+      "city": "Oxie",
+      "lat": 55.54973,
+      "lon": 13.09645,
+      "home": "https://www.ica.se/butiker/nara/malmo/ica-nara-oxie-1003682/",
       "prices": true,
       "offers": true
     },
@@ -19070,6 +20176,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004471",
+      "chain": "ica",
+      "external_id": "1004471",
+      "name": "ICA Nära Rockneby",
+      "address": "Ryssbyvägen 33, 39593 Rockneby",
+      "postcode": "395 93",
+      "city": "Rockneby",
+      "lat": 56.80304,
+      "lon": 16.35232,
+      "home": "https://www.ica.se/butiker/nara/kalmar/ica-nara-rockneby-1004471/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003478",
       "chain": "ica",
       "external_id": "1003478",
@@ -19150,6 +20270,20 @@
       "lat": 63.92438,
       "lon": 16.32902,
       "home": "https://www.ica.se/butiker/nara/stromsund/ica-nara-rosson-1003991/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003483",
+      "chain": "ica",
+      "external_id": "1003483",
+      "name": "ICA Nära Rostedts",
+      "address": "Sandsjövägen 19, 57161 Bodafors",
+      "postcode": "571 61",
+      "city": "Bodafors",
+      "lat": 57.50609,
+      "lon": 14.70159,
+      "home": "https://www.ica.se/butiker/nara/nassjo/ica-nara-rostedts-1003483/",
       "prices": true,
       "offers": true
     },
@@ -19336,6 +20470,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004087",
+      "chain": "ica",
+      "external_id": "1004087",
+      "name": "ICA Nära Rörbäcksnäs",
+      "address": "Rörbäcksnäs 71, 78064 Lima",
+      "postcode": "780 64",
+      "city": "Lima",
+      "lat": 61.13311,
+      "lon": 12.81118,
+      "home": "https://www.ica.se/butiker/nara/malung-salen/ica-nara-rorbacksnas-1004087/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003894",
       "chain": "ica",
       "external_id": "1003894",
@@ -19392,6 +20540,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003500",
+      "chain": "ica",
+      "external_id": "1003500",
+      "name": "ICA Nära Sahlins",
+      "address": "Järnvägsgatan 5, 53530 Kvänum",
+      "postcode": "535 30",
+      "city": "Kvänum",
+      "lat": 58.29914,
+      "lon": 13.18537,
+      "home": "https://www.ica.se/butiker/nara/vara/ica-nara-sahlins-1003500/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003508",
+      "chain": "ica",
+      "external_id": "1003508",
+      "name": "ICA Nära Satelliten",
+      "address": "Råbyvägen 15, 22457 Lund",
+      "postcode": "224 57",
+      "city": "Lund",
+      "lat": 55.6961,
+      "lon": 13.2037,
+      "home": "https://www.ica.se/butiker/nara/lund/ica-nara-satelliten-1003508/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004507",
       "chain": "ica",
       "external_id": "1004507",
@@ -19402,6 +20578,20 @@
       "lat": 60.40609,
       "lon": 15.38251,
       "home": "https://www.ica.se/butiker/nara/borlange/ica-nara-sellnas-1004507/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003515",
+      "chain": "ica",
+      "external_id": "1003515",
+      "name": "ICA Nära Senoren",
+      "address": "Senorenvägen 38, 37354 Senoren",
+      "postcode": "373 54",
+      "city": "Senoren",
+      "lat": 56.12566,
+      "lon": 15.73629,
+      "home": "https://www.ica.se/butiker/nara/karlskrona/ica-nara-senoren-1003515/",
       "prices": true,
       "offers": true
     },
@@ -19462,6 +20652,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003841",
+      "chain": "ica",
+      "external_id": "1003841",
+      "name": "ICA Nära Siljan",
+      "address": "Svedjärnsvägen 1, 79236 Mora",
+      "postcode": "792 36",
+      "city": "Mora",
+      "lat": 60.99247,
+      "lon": 14.52212,
+      "home": "https://www.ica.se/butiker/nara/mora/ica-nara-siljan-1003841/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003433",
+      "chain": "ica",
+      "external_id": "1003433",
+      "name": "ICA Nära Sjöberga Lanthandel",
+      "address": "Kvarnvik Sjöberga, 59796 Åtvidaberg",
+      "postcode": "597 96",
+      "city": "Åtvidaberg",
+      "lat": 58.19491,
+      "lon": 16.36769,
+      "home": "https://www.ica.se/butiker/nara/atvidaberg/ica-nara-sjoberga-lanthandel-1003433/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004426",
       "chain": "ica",
       "external_id": "1004426",
@@ -19518,6 +20736,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004686",
+      "chain": "ica",
+      "external_id": "1004686",
+      "name": "ICA Nära Skivsjö",
+      "address": "Skivsjö 52, 92293 Vindeln",
+      "postcode": "922 93",
+      "city": "Vindeln",
+      "lat": 64.12093,
+      "lon": 19.30583,
+      "home": "https://www.ica.se/butiker/nara/vindeln/ica-nara-skivsjo-1004686/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003572",
       "chain": "ica",
       "external_id": "1003572",
@@ -19546,20 +20778,6 @@
       "offers": true
     },
     {
-      "id": "ica-1003441",
-      "chain": "ica",
-      "external_id": "1003441",
-      "name": "ICA Nära Skultorp",
-      "address": "Klagstorpsvägen 6, 54157 Skövde",
-      "postcode": "541 57",
-      "city": "Skövde",
-      "lat": 58.34228,
-      "lon": 13.82754,
-      "home": "https://www.ica.se/butiker/nara/skovde/ica-nara-skultorp-1003441/",
-      "prices": true,
-      "offers": true
-    },
-    {
       "id": "ica-1004478",
       "chain": "ica",
       "external_id": "1004478",
@@ -19584,6 +20802,20 @@
       "lat": 59.32109,
       "lon": 17.97208,
       "home": "https://www.ica.se/butiker/nara/stockholm/ica-nara-smelivs-1003448/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004682",
+      "chain": "ica",
+      "external_id": "1004682",
+      "name": "ICA Nära Solbacken",
+      "address": "Lövbergavägen 56, 83334 Strömsund",
+      "postcode": "833 34",
+      "city": "Strömsund",
+      "lat": 63.85931,
+      "lon": 15.56672,
+      "home": "https://www.ica.se/butiker/nara/stromsund/ica-nara-solbacken-1004682/",
       "prices": true,
       "offers": true
     },
@@ -19630,6 +20862,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003642",
+      "chain": "ica",
+      "external_id": "1003642",
+      "name": "ICA Nära St Olof",
+      "address": "Byvägen 30, 27740 Sankt Olof",
+      "postcode": "277 40",
+      "city": "Sankt Olof",
+      "lat": 55.63588,
+      "lon": 14.12905,
+      "home": "https://www.ica.se/butiker/nara/simrishamn/ica-nara-st-olof-1003642/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003859",
       "chain": "ica",
       "external_id": "1003859",
@@ -19672,6 +20918,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004679",
+      "chain": "ica",
+      "external_id": "1004679",
+      "name": "ICA Nära Stavsnäshallen",
+      "address": "Stavsnäs Gärde, 13970 Stavsnäs",
+      "postcode": "139 70",
+      "city": "Stavsnäs",
+      "lat": 59.28676,
+      "lon": 18.68959,
+      "home": "https://www.ica.se/butiker/nara/varmdo/ica-nara-stavsnashallen-1004679/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003401",
       "chain": "ica",
       "external_id": "1003401",
@@ -19682,6 +20942,20 @@
       "lat": 58.80642,
       "lon": 16.77807,
       "home": "https://www.ica.se/butiker/nara/nykoping/ica-nara-stigtomta-1003401/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003959",
+      "chain": "ica",
+      "external_id": "1003959",
+      "name": "ICA Nära Stjärnan",
+      "address": "Stationsvägen 29, 82962 Gnarp",
+      "postcode": "829 62",
+      "city": "Gnarp",
+      "lat": 62.05367,
+      "lon": 17.23987,
+      "home": "https://www.ica.se/butiker/nara/nordanstig/ica-nara-stjarnan-1003959/",
       "prices": true,
       "offers": true
     },
@@ -19752,6 +21026,20 @@
       "lat": 60.67527,
       "lon": 17.14176,
       "home": "https://www.ica.se/butiker/nara/gavle/ica-nara-stortorget-1048012/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003737",
+      "chain": "ica",
+      "external_id": "1003737",
+      "name": "ICA Nära Storvik",
+      "address": "Tingsgatan 5, 81230 Storvik",
+      "postcode": "812 30",
+      "city": "Storvik",
+      "lat": 60.58323,
+      "lon": 16.53102,
+      "home": "https://www.ica.se/butiker/nara/sandviken/ica-nara-storvik-1003737/",
       "prices": true,
       "offers": true
     },
@@ -19882,6 +21170,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004419",
+      "chain": "ica",
+      "external_id": "1004419",
+      "name": "ICA Nära Stuvsta",
+      "address": "Stationsvägen 38-40, 14140 Huddinge",
+      "postcode": "141 40",
+      "city": "Huddinge",
+      "lat": 59.25216,
+      "lon": 17.99836,
+      "home": "https://www.ica.se/butiker/nara/huddinge/ica-nara-stuvsta-1004419/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003745",
       "chain": "ica",
       "external_id": "1003745",
@@ -19892,6 +21194,20 @@
       "lat": 62.41572,
       "lon": 16.57914,
       "home": "https://www.ica.se/butiker/nara/sundsvall/ica-nara-stode-1003745/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003747",
+      "chain": "ica",
+      "external_id": "1003747",
+      "name": "ICA Nära Sudrets Livs",
+      "address": "Ekevägen 1, 62341 Havdhem",
+      "postcode": "623 41",
+      "city": "Havdhem",
+      "lat": 57.16084,
+      "lon": 18.33369,
+      "home": "https://www.ica.se/butiker/nara/gotland/sudrets-livs-1003747/",
       "prices": true,
       "offers": true
     },
@@ -20022,6 +21338,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004527",
+      "chain": "ica",
+      "external_id": "1004527",
+      "name": "ICA Nära Söderhöjden",
+      "address": "Frihetsvägen 50, 17733 Järfälla",
+      "postcode": "177 33",
+      "city": "Järfälla",
+      "lat": 59.41663,
+      "lon": 17.84027,
+      "home": "https://www.ica.se/butiker/nara/jarfalla/ica-nara-soderhojden-1004527/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004339",
+      "chain": "ica",
+      "external_id": "1004339",
+      "name": "ICA Nära Söderlivs, Lund",
+      "address": "Stora Södergatan 57, 22223 Lund",
+      "postcode": "222 23",
+      "city": "Lund",
+      "lat": 55.69795,
+      "lon": 13.19035,
+      "home": "https://www.ica.se/butiker/nara/lund/ica-nara-soderlivs-lund-1004339/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004461",
       "chain": "ica",
       "external_id": "1004461",
@@ -20060,6 +21404,20 @@
       "lat": 57.74095,
       "lon": 15.79901,
       "home": "https://www.ica.se/butiker/nara/vimmerby/ica-nara-sodra-vi-1003491/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003782",
+      "chain": "ica",
+      "external_id": "1003782",
+      "name": "ICA Nära Sörbyhallen",
+      "address": "Knalltorpsvägen 1, 97593 Luleå",
+      "postcode": "975 93",
+      "city": "Luleå",
+      "lat": 65.55801,
+      "lon": 21.83235,
+      "home": "https://www.ica.se/butiker/nara/lulea/ica-nara-sorbyhallen-1003782/",
       "prices": true,
       "offers": true
     },
@@ -20116,6 +21474,20 @@
       "lat": 55.86665,
       "lon": 13.09075,
       "home": "https://www.ica.se/butiker/nara/svalov/ica-nara-teckomatorp-1004697/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004105",
+      "chain": "ica",
+      "external_id": "1004105",
+      "name": "ICA Nära Tegelplan",
+      "address": "Tegelbruksvägen 10, 83147 Östersund",
+      "postcode": "831 47",
+      "city": "Östersund",
+      "lat": 63.17007,
+      "lon": 14.66353,
+      "home": "https://www.ica.se/butiker/nara/ostersund/ica-nara-tegelplan-1004105/",
       "prices": true,
       "offers": true
     },
@@ -20218,6 +21590,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004539",
+      "chain": "ica",
+      "external_id": "1004539",
+      "name": "ICA Nära Tjällmo handel",
+      "address": "Länsvägen 60, 59190 Tjällmo",
+      "postcode": "591 90",
+      "city": "Tjällmo",
+      "lat": 58.71484,
+      "lon": 15.35817,
+      "home": "https://www.ica.se/butiker/nara/motala/ica-nara-tjallmo-handel-1004539/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004696",
       "chain": "ica",
       "external_id": "1004696",
@@ -20284,6 +21670,34 @@
       "lat": 55.42538,
       "lon": 13.56777,
       "home": "https://www.ica.se/butiker/nara/skurup/ica-nara-tores-allkop-skivarp-1003818/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004171",
+      "chain": "ica",
+      "external_id": "1004171",
+      "name": "ICA Nära Torgboden, Falsterbo",
+      "address": "Gamla Torg 1, 23940 Falsterbo",
+      "postcode": "239 40",
+      "city": "Falsterbo",
+      "lat": 55.39121,
+      "lon": 12.83414,
+      "home": "https://www.ica.se/butiker/nara/vellinge/ica-nara-torgboden-falsterbo-1004171/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003972",
+      "chain": "ica",
+      "external_id": "1003972",
+      "name": "ICA Nära Torghallen, Kungsör",
+      "address": "Drottninggatan 23, 73631 Kungsör",
+      "postcode": "736 31",
+      "city": "Kungsör",
+      "lat": 59.4227,
+      "lon": 16.09826,
+      "home": "https://www.ica.se/butiker/nara/kungsor/torghallen-kungsor-1003972/",
       "prices": true,
       "offers": true
     },
@@ -20386,6 +21800,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004167",
+      "chain": "ica",
+      "external_id": "1004167",
+      "name": "ICA Nära Träffen, Göteborg",
+      "address": "Björcksgatan 53, 41651 Göteborg",
+      "postcode": "416 51",
+      "city": "Göteborg",
+      "lat": 57.71697,
+      "lon": 12.03307,
+      "home": "https://www.ica.se/butiker/nara/goteborg/ica-nara-traffen-goteborg-1004167/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003834",
       "chain": "ica",
       "external_id": "1003834",
@@ -20438,6 +21866,20 @@
       "lat": 61.72611,
       "lon": 17.13871,
       "home": "https://www.ica.se/butiker/nara/hudiksvall/ica-nara-traffpunkten-1004510/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004141",
+      "chain": "ica",
+      "external_id": "1004141",
+      "name": "ICA Nära Träffpunkten, Backaryd",
+      "address": "Värendsvägen 57, 37277 Backaryd",
+      "postcode": "372 77",
+      "city": "Backaryd",
+      "lat": 56.34567,
+      "lon": 15.15063,
+      "home": "https://www.ica.se/butiker/nara/ronneby/ica-nara-traffpunkten-1004141/",
       "prices": true,
       "offers": true
     },
@@ -20638,6 +22080,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004706",
+      "chain": "ica",
+      "external_id": "1004706",
+      "name": "ICA Nära Vemdalen",
+      "address": "Storgårdsgatan 1, 84671 Vemdalen",
+      "postcode": "846 71",
+      "city": "Vemdalen",
+      "lat": 62.44554,
+      "lon": 13.86168,
+      "home": "https://www.ica.se/butiker/nara/harjedalen/ica-nara-vemdalen-1004706/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004705",
       "chain": "ica",
       "external_id": "1004705",
@@ -20662,6 +22118,20 @@
       "lat": 56.97806,
       "lon": 12.65078,
       "home": "https://www.ica.se/butiker/nara/falkenberg/ica-nara-vessige-1004115/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003922",
+      "chain": "ica",
+      "external_id": "1003922",
+      "name": "ICA Nära Vibble",
+      "address": "Snidaregatan 2, 62259 Visby",
+      "postcode": "622 59",
+      "city": "Visby",
+      "lat": 57.60145,
+      "lon": 18.25132,
+      "home": "https://www.ica.se/butiker/nara/gotland/ica-nara-vibble-1003922/",
       "prices": true,
       "offers": true
     },
@@ -20718,6 +22188,34 @@
       "lat": 59.39384,
       "lon": 15.83215,
       "home": "https://www.ica.se/butiker/nara/arboga/ica-nara-vilstahallen-1003551/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003640",
+      "chain": "ica",
+      "external_id": "1003640",
+      "name": "ICA Nära Viltspecialisten Hästveda",
+      "address": "Östra Storgatan 31, 28276 Hästveda",
+      "postcode": "282 76",
+      "city": "Hästveda",
+      "lat": 56.28871,
+      "lon": 13.93681,
+      "home": "https://www.ica.se/butiker/nara/hassleholm/ica-nara-viltspecialisten-hastveda-1003640/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003634",
+      "chain": "ica",
+      "external_id": "1003634",
+      "name": "ICA Nära Vinninga",
+      "address": "Varavägen 2, 53171 Vinninga",
+      "postcode": "531 71",
+      "city": "Vinninga",
+      "lat": 58.45276,
+      "lon": 13.26802,
+      "home": "https://www.ica.se/butiker/nara/lidkoping/gunnarssons-1003634/",
       "prices": true,
       "offers": true
     },
@@ -20792,6 +22290,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003557",
+      "chain": "ica",
+      "external_id": "1003557",
+      "name": "ICA Nära Vretahallen",
+      "address": "Bergsbadsvägen 1, 59077 Vreta Kloster",
+      "postcode": "590 77",
+      "city": "Vreta Kloster",
+      "lat": 58.48778,
+      "lon": 15.53323,
+      "home": "https://www.ica.se/butiker/nara/linkoping/ica-nara-vretahallen-1003557/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003629",
       "chain": "ica",
       "external_id": "1003629",
@@ -20830,6 +22342,20 @@
       "lat": 56.31611,
       "lon": 12.77101,
       "home": "https://www.ica.se/butiker/nara/angelholm/ica-nara-vagen-1004452/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003559",
+      "chain": "ica",
+      "external_id": "1003559",
+      "name": "ICA Nära Vårby Gård",
+      "address": "Vårby Allé 22, 14340 Vårby",
+      "postcode": "143 40",
+      "city": "Vårby",
+      "lat": 59.26392,
+      "lon": 17.88452,
+      "home": "https://www.ica.se/butiker/nara/huddinge/ica-nara-varby-gard-1003559/",
       "prices": true,
       "offers": true
     },
@@ -21072,6 +22598,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003812",
+      "chain": "ica",
+      "external_id": "1003812",
+      "name": "ICA Nära Årsta",
+      "address": "Sköntorpsvägen 27, 12038 Årsta",
+      "postcode": "120 38",
+      "city": "Årsta",
+      "lat": 59.29776,
+      "lon": 18.06286,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-nara-arsta-1003812/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004326",
       "chain": "ica",
       "external_id": "1004326",
@@ -21096,6 +22636,20 @@
       "lat": 60.51468,
       "lon": 16.73357,
       "home": "https://www.ica.se/butiker/nara/sandviken/ica-nara-arsunda-1004545/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004025",
+      "chain": "ica",
+      "external_id": "1004025",
+      "name": "ICA Nära Åseda",
+      "address": "Olofsgatan 12, 36430 Åseda",
+      "postcode": "364 30",
+      "city": "Åseda",
+      "lat": 57.17224,
+      "lon": 15.34437,
+      "home": "https://www.ica.se/butiker/nara/uppvidinge/ica-nara-aseda-1004025/",
       "prices": true,
       "offers": true
     },
@@ -21268,6 +22822,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004235",
+      "chain": "ica",
+      "external_id": "1004235",
+      "name": "ICA Odenhallen, Odensbacken",
+      "address": "Valstavägen 1, 71531 Odensbacken",
+      "postcode": "715 31",
+      "city": "Odensbacken",
+      "lat": 59.1565,
+      "lon": 15.52554,
+      "home": "https://www.ica.se/butiker/supermarket/orebro/ica-odenhallen-odensbacken-1004235/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1007008",
+      "chain": "ica",
+      "external_id": "1007008",
+      "name": "ICA Polar",
+      "address": "Kalixvägen 78, 98271 Hakkas",
+      "postcode": "982 71",
+      "city": "Hakkas",
+      "lat": 66.91837,
+      "lon": 21.55454,
+      "home": "https://www.ica.se/butiker/nara/gallivare/ica-polar-1007008/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003742",
       "chain": "ica",
       "external_id": "1003742",
@@ -21278,6 +22860,20 @@
       "lat": 59.42927,
       "lon": 18.33542,
       "home": "https://www.ica.se/butiker/nara/vaxholm/ica-resaro-1003742/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004711",
+      "chain": "ica",
+      "external_id": "1004711",
+      "name": "ICA Riddaren, Stockholm",
+      "address": "Blekingegatan 1, 11856 Stockholm",
+      "postcode": "118 56",
+      "city": "Stockholm",
+      "lat": 59.30898,
+      "lon": 18.06431,
+      "home": "https://www.ica.se/butiker/nara/stockholm/ica-riddaren-stockholm-1004711/",
       "prices": true,
       "offers": true
     },
@@ -21306,6 +22902,20 @@
       "lat": 59.33936,
       "lon": 18.03568,
       "home": "https://www.ica.se/butiker/nara/stockholm/ica-st-eriksplan-1003534/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004703",
+      "chain": "ica",
+      "external_id": "1004703",
+      "name": "ICA Sandviken Karlskoga",
+      "address": "Sandviksvägen 14, 69152 Karlskoga",
+      "postcode": "691 52",
+      "city": "Karlskoga",
+      "lat": 59.3294,
+      "lon": 14.56291,
+      "home": "https://www.ica.se/butiker/nara/karlskoga/ica-sandviken-karlskoga-1004703/",
       "prices": true,
       "offers": true
     },
@@ -21464,16 +23074,30 @@
       "offers": true
     },
     {
-      "id": "ica-1004079",
+      "id": "ica-1003645",
       "chain": "ica",
-      "external_id": "1004079",
-      "name": "ICA Supermarket Almérs",
-      "address": "Björnhovda 116, 38635 Färjestaden",
-      "postcode": "386 35",
-      "city": "Färjestaden",
-      "lat": 56.65095,
-      "lon": 16.51736,
-      "home": "https://www.ica.se/butiker/supermarket/morbylanga/ica-supermarket-almers-1004079/",
+      "external_id": "1003645",
+      "name": "ICA Supermarket Algots Mönsterås",
+      "address": "Södra vägen 17, 38334 Mönsterås",
+      "postcode": "383 34",
+      "city": "Mönsterås",
+      "lat": 57.02797,
+      "lon": 16.43997,
+      "home": "https://www.ica.se/butiker/supermarket/monsteras/ica-supermarket-algots-monsteras-1003645/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003652",
+      "chain": "ica",
+      "external_id": "1003652",
+      "name": "ICA Supermarket Alnö",
+      "address": "Alnö Centrum, Raholmsvägen, 86531 Alnö",
+      "postcode": "865 31",
+      "city": "Alnö",
+      "lat": 62.42911,
+      "lon": 17.41017,
+      "home": "https://www.ica.se/butiker/supermarket/sundsvall/ica-supermarket-alno-1003652/",
       "prices": true,
       "offers": true
     },
@@ -21488,6 +23112,20 @@
       "lat": 60.06414,
       "lon": 18.08087,
       "home": "https://www.ica.se/butiker/supermarket/osthammar/ica-supermarket-alunda-1003654/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003883",
+      "chain": "ica",
+      "external_id": "1003883",
+      "name": "ICA Supermarket Alvesta",
+      "address": "Allbogatan 11, 34230 Alvesta",
+      "postcode": "342 30",
+      "city": "Alvesta",
+      "lat": 56.90051,
+      "lon": 14.55293,
+      "home": "https://www.ica.se/butiker/supermarket/alvesta/ica-supermarket-alvesta-1003883/",
       "prices": true,
       "offers": true
     },
@@ -21674,6 +23312,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004155",
+      "chain": "ica",
+      "external_id": "1004155",
+      "name": "ICA Supermarket Baronen, Stockholm",
+      "address": "Odengatan 40, 11351 Stockholm",
+      "postcode": "113 51",
+      "city": "Stockholm",
+      "lat": 59.3448,
+      "lon": 18.05786,
+      "home": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-baronen-stockholm-1004155/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003497",
       "chain": "ica",
       "external_id": "1003497",
@@ -21716,6 +23368,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004523",
+      "chain": "ica",
+      "external_id": "1004523",
+      "name": "ICA Supermarket Berga Centrum, Kalmar",
+      "address": "Rimsmedsvägen 19, 39352 Kalmar",
+      "postcode": "393 52",
+      "city": "Kalmar",
+      "lat": 56.69178,
+      "lon": 16.33906,
+      "home": "https://www.ica.se/butiker/supermarket/kalmar/ica-supermarket-berga-centrum-kalmar-1004523/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003586",
       "chain": "ica",
       "external_id": "1003586",
@@ -21726,6 +23392,20 @@
       "lat": 58.39233,
       "lon": 15.64308,
       "home": "https://www.ica.se/butiker/supermarket/linkoping/ica-supermarket-berga-centrum-linkoping-1003586/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004472",
+      "chain": "ica",
+      "external_id": "1004472",
+      "name": "ICA Supermarket Bergsjö",
+      "address": "Storgatan 19, 82950 Bergsjö",
+      "postcode": "829 50",
+      "city": "Bergsjö",
+      "lat": 61.98435,
+      "lon": 17.05897,
+      "home": "https://www.ica.se/butiker/supermarket/nordanstig/ica-supermarket-bergsjo-1004472/",
       "prices": true,
       "offers": true
     },
@@ -21894,6 +23574,34 @@
       "lat": 55.45659,
       "lon": 14.17825,
       "home": "https://www.ica.se/butiker/supermarket/simrishamn/ica-supermarket-borrby-1004046/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003723",
+      "chain": "ica",
+      "external_id": "1003723",
+      "name": "ICA Supermarket Boström",
+      "address": "Göteborgsvägen 49, 46330 Lilla Edet",
+      "postcode": "463 30",
+      "city": "Lilla Edet",
+      "lat": 58.13726,
+      "lon": 12.12772,
+      "home": "https://www.ica.se/butiker/supermarket/lilla-edet/ica-supermarket-bostrom-1003723/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004433",
+      "chain": "ica",
+      "external_id": "1004433",
+      "name": "ICA Supermarket Brandbergen",
+      "address": "Jungfruns gata 418, 13660 Haninge",
+      "postcode": "136 60",
+      "city": "Haninge",
+      "lat": 59.17256,
+      "lon": 18.16973,
+      "home": "https://www.ica.se/butiker/supermarket/haninge/ica-supermarket-brandbergen-1004433/",
       "prices": true,
       "offers": true
     },
@@ -22094,16 +23802,16 @@
       "offers": true
     },
     {
-      "id": "ica-1037008",
+      "id": "ica-1004159",
       "chain": "ica",
-      "external_id": "1037008",
-      "name": "ICA Supermarket Charlottenberg",
-      "address": "Källgatan 15B, 67392 Charlottenberg",
-      "postcode": "673 92",
-      "city": "Charlottenberg",
-      "lat": 59.87448,
-      "lon": 12.28653,
-      "home": "https://www.ica.se/butiker/supermarket/eda/ica-supermarket-charlottenberg-1037008/",
+      "external_id": "1004159",
+      "name": "ICA Supermarket Charlottenborg",
+      "address": "Charlottenborgs Centrum, 59146 Motala",
+      "postcode": "591 46",
+      "city": "Motala",
+      "lat": 58.54094,
+      "lon": 15.06838,
+      "home": "https://www.ica.se/butiker/supermarket/motala/ica-supermarket-charlottenborg-1004159/",
       "prices": true,
       "offers": true
     },
@@ -22178,6 +23886,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004104",
+      "chain": "ica",
+      "external_id": "1004104",
+      "name": "ICA Supermarket Cityhallen Växjö",
+      "address": "Sandgärdsgatan 8, 35230 Växjö",
+      "postcode": "352 30",
+      "city": "Växjö",
+      "lat": 56.87793,
+      "lon": 14.80709,
+      "home": "https://www.ica.se/butiker/supermarket/vaxjo/ica-supermarket-cityhallen-vaxjo-1004104/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1156002",
       "chain": "ica",
       "external_id": "1156002",
@@ -22202,6 +23924,20 @@
       "lat": 61.79965,
       "lon": 16.55719,
       "home": "https://www.ica.se/butiker/supermarket/hudiksvall/ica-supermarket-delsbohallen-1004127/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004252",
+      "chain": "ica",
+      "external_id": "1004252",
+      "name": "ICA Supermarket Derome",
+      "address": "Bjurumsvägen 1, 43268 Veddige",
+      "postcode": "432 68",
+      "city": "Veddige",
+      "lat": 57.23456,
+      "lon": 12.31698,
+      "home": "https://www.ica.se/butiker/supermarket/varberg/ica-supermarket-derome-1004252/",
       "prices": true,
       "offers": true
     },
@@ -22276,20 +24012,6 @@
       "offers": true
     },
     {
-      "id": "ica-1004151",
-      "chain": "ica",
-      "external_id": "1004151",
-      "name": "ICA Supermarket Ekshärad",
-      "address": "Torsbyvägen 1, 68360 Ekshärad",
-      "postcode": "683 60",
-      "city": "Ekshärad",
-      "lat": 60.17244,
-      "lon": 13.49503,
-      "home": "https://www.ica.se/butiker/supermarket/hagfors/ica-supermarket-indianen-eksharad-1004151/",
-      "prices": true,
-      "offers": true
-    },
-    {
       "id": "ica-1004391",
       "chain": "ica",
       "external_id": "1004391",
@@ -22314,6 +24036,34 @@
       "lat": 59.31195,
       "lon": 18.20318,
       "home": "https://www.ica.se/butiker/supermarket/nacka/ica-supermarket-ektorp-1003479/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004469",
+      "chain": "ica",
+      "external_id": "1004469",
+      "name": "ICA Supermarket Emmaboda",
+      "address": "Järnvägsgatan 28, 36130 Emmaboda",
+      "postcode": "361 30",
+      "city": "Emmaboda",
+      "lat": 56.63006,
+      "lon": 15.53666,
+      "home": "https://www.ica.se/butiker/supermarket/emmaboda/ica-supermarket-emmaboda-1004469/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003556",
+      "chain": "ica",
+      "external_id": "1003556",
+      "name": "ICA Supermarket Eneby",
+      "address": "Slåttergatan 80/Eneby Centrum, 60212 Norrköping",
+      "postcode": "602 12",
+      "city": "Norrköping",
+      "lat": 58.60358,
+      "lon": 16.14527,
+      "home": "https://www.ica.se/butiker/supermarket/norrkoping/ica-supermarket-eneby-1003556/",
       "prices": true,
       "offers": true
     },
@@ -22388,6 +24138,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003880",
+      "chain": "ica",
+      "external_id": "1003880",
+      "name": "ICA Supermarket Falköping",
+      "address": "Falegatan 11A, 52133 Falköping",
+      "postcode": "521 33",
+      "city": "Falköping",
+      "lat": 58.17492,
+      "lon": 13.55393,
+      "home": "https://www.ica.se/butiker/supermarket/falkoping/ica-supermarket-falkoping-1003880/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004519",
       "chain": "ica",
       "external_id": "1004519",
@@ -22402,6 +24166,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004173",
+      "chain": "ica",
+      "external_id": "1004173",
+      "name": "ICA Supermarket Favoriten",
+      "address": "Margretelunds Centrum, 18460 Åkersberga",
+      "postcode": "184 60",
+      "city": "Åkersberga",
+      "lat": 59.47219,
+      "lon": 18.33157,
+      "home": "https://www.ica.se/butiker/supermarket/osteraker/ica-supermarket-favoriten-1004173/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004190",
       "chain": "ica",
       "external_id": "1004190",
@@ -22412,6 +24190,20 @@
       "lat": 60.88434,
       "lon": 15.11895,
       "home": "https://www.ica.se/butiker/supermarket/rattvik/ica-supermarket-fiolen-1004190/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004342",
+      "chain": "ica",
+      "external_id": "1004342",
+      "name": "ICA Supermarket Fisksätra",
+      "address": "Fisksätra Centrum, 13341 Saltsjöbaden",
+      "postcode": "133 41",
+      "city": "Saltsjöbaden",
+      "lat": 59.29329,
+      "lon": 18.25773,
+      "home": "https://www.ica.se/butiker/supermarket/nacka/ica-supermarket-fisksatra-1004342/",
       "prices": true,
       "offers": true
     },
@@ -22696,6 +24488,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004431",
+      "chain": "ica",
+      "external_id": "1004431",
+      "name": "ICA Supermarket Grästorp",
+      "address": "Torggatan 12, 46730 Grästorp",
+      "postcode": "467 30",
+      "city": "Grästorp",
+      "lat": 58.33429,
+      "lon": 12.68076,
+      "home": "https://www.ica.se/butiker/supermarket/grastorp/ica-supermarket-grastorp-1004431/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003595",
       "chain": "ica",
       "external_id": "1003595",
@@ -22724,6 +24530,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003881",
+      "chain": "ica",
+      "external_id": "1003881",
+      "name": "ICA Supermarket Gårdsten",
+      "address": "Muskotgatan 5, 42441 Angered",
+      "postcode": "424 41",
+      "city": "Angered",
+      "lat": 57.804,
+      "lon": 12.03194,
+      "home": "https://www.ica.se/butiker/supermarket/goteborg/ica-supermarket-gardsten-1003881/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004429",
+      "chain": "ica",
+      "external_id": "1004429",
+      "name": "ICA Supermarket Habo",
+      "address": "Jönköpingsvägen 1, 56631 Habo",
+      "postcode": "566 31",
+      "city": "Habo",
+      "lat": 57.90899,
+      "lon": 14.07533,
+      "home": "https://www.ica.se/butiker/supermarket/habo/ica-supermarket-habo-1004429/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004468",
       "chain": "ica",
       "external_id": "1004468",
@@ -22748,6 +24582,20 @@
       "lat": 59.38193,
       "lon": 13.51293,
       "home": "https://www.ica.se/butiker/supermarket/karlstad/ica-supermarket-hagahallen-1003888/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004061",
+      "chain": "ica",
+      "external_id": "1004061",
+      "name": "ICA Supermarket Hagsätra",
+      "address": "Hagsätra Torg 28, 12473 Bandhagen",
+      "postcode": "124 73",
+      "city": "Bandhagen",
+      "lat": 59.26231,
+      "lon": 18.01387,
+      "home": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-hagsatra-1004061/",
       "prices": true,
       "offers": true
     },
@@ -22794,6 +24642,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003808",
+      "chain": "ica",
+      "external_id": "1003808",
+      "name": "ICA Supermarket Hammenhög",
+      "address": "Simrishamnsvägen 7, 27650 Hammenhög",
+      "postcode": "276 50",
+      "city": "Hammenhög",
+      "lat": 55.50305,
+      "lon": 14.15445,
+      "home": "https://www.ica.se/butiker/supermarket/simrishamn/ica-supermarket-hammenhog-1003808/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004530",
       "chain": "ica",
       "external_id": "1004530",
@@ -22818,6 +24680,20 @@
       "lat": 59.93838,
       "lon": 16.86593,
       "home": "https://www.ica.se/butiker/supermarket/heby/ica-supermarket-heby-1003630/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003912",
+      "chain": "ica",
+      "external_id": "1003912",
+      "name": "ICA Supermarket Hede",
+      "address": "Storgatan 16, 84093 Hede",
+      "postcode": "840 93",
+      "city": "Hede",
+      "lat": 62.41851,
+      "lon": 13.51708,
+      "home": "https://www.ica.se/butiker/supermarket/harjedalen/ica-supermarket-hede-1003912/",
       "prices": true,
       "offers": true
     },
@@ -22874,6 +24750,20 @@
       "lat": 55.56684,
       "lon": 13.02025,
       "home": "https://www.ica.se/butiker/supermarket/malmo/ica-supermarket-hermodsdal-1003756/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003923",
+      "chain": "ica",
+      "external_id": "1003923",
+      "name": "ICA Supermarket Herrljunga",
+      "address": "Magasinsgatan 6, 52430 Herrljunga",
+      "postcode": "524 30",
+      "city": "Herrljunga",
+      "lat": 58.07829,
+      "lon": 13.02687,
+      "home": "https://www.ica.se/butiker/supermarket/herrljunga/ica-supermarket-herrljunga-1003923/",
       "prices": true,
       "offers": true
     },
@@ -22962,6 +24852,48 @@
       "offers": true
     },
     {
+      "id": "ica-1004240",
+      "chain": "ica",
+      "external_id": "1004240",
+      "name": "ICA Supermarket Horndal",
+      "address": "Stora vägen 47, 77467 Horndal",
+      "postcode": "774 67",
+      "city": "Horndal",
+      "lat": 60.29418,
+      "lon": 16.40439,
+      "home": "https://www.ica.se/butiker/supermarket/avesta/ica-supermarket-horndal-1004240/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003996",
+      "chain": "ica",
+      "external_id": "1003996",
+      "name": "ICA Supermarket Hovmantorp",
+      "address": "Storgatan 61, 36051 Hovmantorp",
+      "postcode": "360 51",
+      "city": "Hovmantorp",
+      "lat": 56.78767,
+      "lon": 15.13163,
+      "home": "https://www.ica.se/butiker/supermarket/lessebo/ica-supermarket-hovmantorp-1003996/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003792",
+      "chain": "ica",
+      "external_id": "1003792",
+      "name": "ICA Supermarket Hovshaga",
+      "address": "Pomonavägen 6, 35261 Växjö",
+      "postcode": "352 61",
+      "city": "Växjö",
+      "lat": 56.90931,
+      "lon": 14.79609,
+      "home": "https://www.ica.se/butiker/supermarket/vaxjo/ica-supermarket-hovshaga-1003792/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004270",
       "chain": "ica",
       "external_id": "1004270",
@@ -23004,6 +24936,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003945",
+      "chain": "ica",
+      "external_id": "1003945",
+      "name": "ICA Supermarket Hägerstensåsen",
+      "address": "Sparbanksvägen 30, 12932 Hägersten",
+      "postcode": "129 32",
+      "city": "Hägersten",
+      "lat": 59.29712,
+      "lon": 17.98264,
+      "home": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-hagerstensasen-1003945/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004531",
       "chain": "ica",
       "external_id": "1004531",
@@ -23028,6 +24974,20 @@
       "lat": 58.70272,
       "lon": 15.81041,
       "home": "https://www.ica.se/butiker/supermarket/finspang/ica-supermarket-harstorp-finspang-1004045/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004157",
+      "chain": "ica",
+      "external_id": "1004157",
+      "name": "ICA Supermarket Håsta",
+      "address": "Västra Vägen 9, 82440 Hudiksvall",
+      "postcode": "824 40",
+      "city": "Hudiksvall",
+      "lat": 61.71956,
+      "lon": 17.08972,
+      "home": "https://www.ica.se/butiker/supermarket/hudiksvall/ica-supermarket-hasta-1004157/",
       "prices": true,
       "offers": true
     },
@@ -23340,6 +25300,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004075",
+      "chain": "ica",
+      "external_id": "1004075",
+      "name": "ICA Supermarket Knuten",
+      "address": "Oppeby Centrum, 61102 Nyköping",
+      "postcode": "611 02",
+      "city": "Nyköping",
+      "lat": 58.76922,
+      "lon": 16.98838,
+      "home": "https://www.ica.se/butiker/supermarket/nykoping/ica-supermarket-oppeby-1004075/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004273",
       "chain": "ica",
       "external_id": "1004273",
@@ -23350,6 +25324,34 @@
       "lat": 59.59811,
       "lon": 15.84562,
       "home": "https://www.ica.se/butiker/supermarket/koping/ica-supermarket-kolsva-handel-1004273/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004440",
+      "chain": "ica",
+      "external_id": "1004440",
+      "name": "ICA Supermarket Kopparhallen",
+      "address": "Bergmästaregatan 8 B, 71431 Kopparberg",
+      "postcode": "714 31",
+      "city": "Kopparberg",
+      "lat": 59.87519,
+      "lon": 14.99634,
+      "home": "https://www.ica.se/butiker/supermarket/ljusnarsberg/ica-supermarket-kopparhallen-1004440/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004054",
+      "chain": "ica",
+      "external_id": "1004054",
+      "name": "ICA Supermarket Kramfors",
+      "address": "Dr. Barks gata 2, 87230 Kramfors",
+      "postcode": "872 30",
+      "city": "Kramfors",
+      "lat": 62.93246,
+      "lon": 17.78219,
+      "home": "https://www.ica.se/butiker/supermarket/kramfors/ica-supermarket-kramfors-1004054/",
       "prices": true,
       "offers": true
     },
@@ -23452,6 +25454,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004398",
+      "chain": "ica",
+      "external_id": "1004398",
+      "name": "ICA Supermarket Kvarnen, Borlänge",
+      "address": "Kvarnforsgatan 2, 78466 Borlänge",
+      "postcode": "784 66",
+      "city": "Borlänge",
+      "lat": 60.51673,
+      "lon": 15.41482,
+      "home": "https://www.ica.se/butiker/supermarket/borlange/ica-supermarket-kvarnen-borlange-1004398/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004397",
       "chain": "ica",
       "external_id": "1004397",
@@ -23522,16 +25538,16 @@
       "offers": true
     },
     {
-      "id": "ica-1004547",
+      "id": "ica-1003529",
       "chain": "ica",
-      "external_id": "1004547",
-      "name": "ICA Supermarket Kållekärr",
-      "address": "Kållekärr 50, 47193 Kållekärr",
-      "postcode": "471 93",
-      "city": "Kållekärr",
-      "lat": 58.02414,
-      "lon": 11.65471,
-      "home": "https://www.ica.se/butiker/supermarket/tjorn/ica-supermarket-kallekarr-1004547/",
+      "external_id": "1003529",
+      "name": "ICA Supermarket Köpcenter Järna",
+      "address": "Storgatan 4, 15330 Järna",
+      "postcode": "153 30",
+      "city": "Järna",
+      "lat": 59.09033,
+      "lon": 17.56437,
+      "home": "https://www.ica.se/butiker/supermarket/sodertalje/ica-supermarket-kopcenter-jarna-1003529/",
       "prices": true,
       "offers": true
     },
@@ -23546,20 +25562,6 @@
       "lat": 57.71008,
       "lon": 12.79305,
       "home": "https://www.ica.se/butiker/supermarket/boras/ica-supermarket-kopet-1003504/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1004192",
-      "chain": "ica",
-      "external_id": "1004192",
-      "name": "ICA Supermarket Köping",
-      "address": "Nibble Torg, 73152 Köping",
-      "postcode": "731 52",
-      "city": "Köping",
-      "lat": 59.51234,
-      "lon": 15.96867,
-      "home": "https://www.ica.se/butiker/supermarket/koping/ica-supermarket-koping-1004192/",
       "prices": true,
       "offers": true
     },
@@ -23984,6 +25986,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004226",
+      "chain": "ica",
+      "external_id": "1004226",
+      "name": "ICA Supermarket Matmästaren",
+      "address": "Samuel Permans Gata 26, 83142 Östersund",
+      "postcode": "831 42",
+      "city": "Östersund",
+      "lat": 63.17945,
+      "lon": 14.651,
+      "home": "https://www.ica.se/butiker/supermarket/ostersund/ica-supermarket-matmastaren-1004226/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004230",
       "chain": "ica",
       "external_id": "1004230",
@@ -24054,6 +26070,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003597",
+      "chain": "ica",
+      "external_id": "1003597",
+      "name": "ICA Supermarket Mullsjö",
+      "address": "Skaraborgsgatan 3, 56531 Mullsjö",
+      "postcode": "565 31",
+      "city": "Mullsjö",
+      "lat": 57.91539,
+      "lon": 13.87091,
+      "home": "https://www.ica.se/butiker/supermarket/mullsjo/ica-supermarket-mullsjo-1003597/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003771",
       "chain": "ica",
       "external_id": "1003771",
@@ -24106,6 +26136,20 @@
       "lat": 56.89004,
       "lon": 14.79614,
       "home": "https://www.ica.se/butiker/supermarket/vaxjo/ica-supermarket-morners-1051005/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004520",
+      "chain": "ica",
+      "external_id": "1004520",
+      "name": "ICA Supermarket Noltorp",
+      "address": "Noltorps Centrum, 44115 Alingsås",
+      "postcode": "441 15",
+      "city": "Alingsås",
+      "lat": 57.93779,
+      "lon": 12.52219,
+      "home": "https://www.ica.se/butiker/supermarket/alingsas/ica-supermarket-noltorp-1004520/",
       "prices": true,
       "offers": true
     },
@@ -24292,6 +26336,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004114",
+      "chain": "ica",
+      "external_id": "1004114",
+      "name": "ICA Supermarket Näsbyn",
+      "address": "Flygfältsvägen 27, 95261 Kalix",
+      "postcode": "952 61",
+      "city": "Kalix",
+      "lat": 65.84803,
+      "lon": 23.17391,
+      "home": "https://www.ica.se/butiker/supermarket/kalix/ica-supermarket-nasbyn-1004114/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004597",
       "chain": "ica",
       "external_id": "1004597",
@@ -24302,6 +26360,20 @@
       "lat": 63.1555,
       "lon": 14.68315,
       "home": "https://www.ica.se/butiker/supermarket/ostersund/ica-supermarket-odenhallen-1004597/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004576",
+      "chain": "ica",
+      "external_id": "1004576",
+      "name": "ICA Supermarket Olskroken",
+      "address": "Redbergsvägen 14, 41665 Göteborg",
+      "postcode": "416 65",
+      "city": "Göteborg",
+      "lat": 57.71475,
+      "lon": 11.99965,
+      "home": "https://www.ica.se/butiker/supermarket/goteborg/ica-supermarket-olskroken-1004576/",
       "prices": true,
       "offers": true
     },
@@ -24330,6 +26402,20 @@
       "lat": 61.117,
       "lon": 14.62878,
       "home": "https://www.ica.se/butiker/supermarket/orsa/ica-supermarket-orsahallen-1004275/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003794",
+      "chain": "ica",
+      "external_id": "1003794",
+      "name": "ICA Supermarket Osby",
+      "address": "Västra Järnvägsgatan 21, 28331 Osby",
+      "postcode": "283 31",
+      "city": "Osby",
+      "lat": 56.38077,
+      "lon": 13.99317,
+      "home": "https://www.ica.se/butiker/supermarket/osby/ica-supermarket-osby-1003794/",
       "prices": true,
       "offers": true
     },
@@ -24404,6 +26490,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003780",
+      "chain": "ica",
+      "external_id": "1003780",
+      "name": "ICA Supermarket Riddaren, Hova",
+      "address": "Torggatan 10, 54832 Hova",
+      "postcode": "548 32",
+      "city": "Hova",
+      "lat": 58.85729,
+      "lon": 14.21663,
+      "home": "https://www.ica.se/butiker/supermarket/gullspang/ica-supermarket-hova-1003780/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004066",
       "chain": "ica",
       "external_id": "1004066",
@@ -24414,20 +26514,6 @@
       "lat": 58.13659,
       "lon": 15.68568,
       "home": "https://www.ica.se/butiker/supermarket/kinda/ica-supermarket-rimforsa-1004066/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1003933",
-      "chain": "ica",
-      "external_id": "1003933",
-      "name": "ICA Supermarket Ringen, Sthlm",
-      "address": "Götgatan 132, 11862 Stockholm",
-      "postcode": "118 62",
-      "city": "Stockholm",
-      "lat": 59.30789,
-      "lon": 18.07588,
-      "home": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-ringen-sthlm-1003933/",
       "prices": true,
       "offers": true
     },
@@ -24484,6 +26570,20 @@
       "lat": 57.02352,
       "lon": 14.89212,
       "home": "https://www.ica.se/butiker/supermarket/vaxjo/ica-supermarket-rottne-1003701/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003495",
+      "chain": "ica",
+      "external_id": "1003495",
+      "name": "ICA Supermarket Rödeby Allivs",
+      "address": "Johannesbergsvägen 2, 37342 Rödeby",
+      "postcode": "373 42",
+      "city": "Rödeby",
+      "lat": 56.26283,
+      "lon": 15.61878,
+      "home": "https://www.ica.se/butiker/supermarket/karlskrona/ica-supermarket-rodeby-allivs-1003495/",
       "prices": true,
       "offers": true
     },
@@ -24596,6 +26696,20 @@
       "lat": 55.55665,
       "lon": 14.3467,
       "home": "https://www.ica.se/butiker/supermarket/simrishamn/ica-supermarket-simrishamn-1003463/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004158",
+      "chain": "ica",
+      "external_id": "1004158",
+      "name": "ICA Supermarket Själevad",
+      "address": "Gottnevägen 1, 89431 Själevad",
+      "postcode": "894 31",
+      "city": "Själevad",
+      "lat": 63.29881,
+      "lon": 18.59375,
+      "home": "https://www.ica.se/butiker/supermarket/ornskoldsvik/ica-supermarket-sjalevad-1004158/",
       "prices": true,
       "offers": true
     },
@@ -24736,6 +26850,20 @@
       "lat": 59.62031,
       "lon": 16.59337,
       "home": "https://www.ica.se/butiker/supermarket/vasteras/ica-supermarket-skiljebo-1004495/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003506",
+      "chain": "ica",
+      "external_id": "1003506",
+      "name": "ICA Supermarket Skoghall",
+      "address": "Björkhagsgatan 9, 66332 Skoghall",
+      "postcode": "663 32",
+      "city": "Skoghall",
+      "lat": 59.32487,
+      "lon": 13.46739,
+      "home": "https://www.ica.se/butiker/supermarket/hammaro/ica-supermarket-skoghall-1003506/",
       "prices": true,
       "offers": true
     },
@@ -25006,6 +27134,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003906",
+      "chain": "ica",
+      "external_id": "1003906",
+      "name": "ICA Supermarket Spiralen",
+      "address": "S:t Persgatan 110, 60233 Norrköping",
+      "postcode": "602 33",
+      "city": "Norrköping",
+      "lat": 58.58613,
+      "lon": 16.19047,
+      "home": "https://www.ica.se/butiker/supermarket/norrkoping/ica-supermarket-spiralen-1003906/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004204",
       "chain": "ica",
       "external_id": "1004204",
@@ -25030,6 +27172,20 @@
       "lat": 55.64273,
       "lon": 13.20484,
       "home": "https://www.ica.se/butiker/supermarket/staffanstorp/ica-supermarket-staffanstorp-1003400/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003387",
+      "chain": "ica",
+      "external_id": "1003387",
+      "name": "ICA Supermarket Starks",
+      "address": "Strömsbruksvägen 6, 82995 Harmånger",
+      "postcode": "829 95",
+      "city": "Harmånger",
+      "lat": 61.92793,
+      "lon": 17.21743,
+      "home": "https://www.ica.se/butiker/supermarket/nordanstig/ica-supermarket-starks-1003387/",
       "prices": true,
       "offers": true
     },
@@ -25076,6 +27232,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003659",
+      "chain": "ica",
+      "external_id": "1003659",
+      "name": "ICA Supermarket Stinsen",
+      "address": "Mörevägen 22, 38830 Ljungbyholm",
+      "postcode": "388 30",
+      "city": "Ljungbyholm",
+      "lat": 56.63515,
+      "lon": 16.17419,
+      "home": "https://www.ica.se/butiker/supermarket/kalmar/ica-supermarket-stinsen-1003659/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004388",
       "chain": "ica",
       "external_id": "1004388",
@@ -25100,6 +27270,20 @@
       "lat": 58.41115,
       "lon": 15.62706,
       "home": "https://www.ica.se/butiker/supermarket/linkoping/ica-supermarket-storgatan-1004552/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004477",
+      "chain": "ica",
+      "external_id": "1004477",
+      "name": "ICA Supermarket Storuman",
+      "address": "Skolgatan 21, 92331 Storuman",
+      "postcode": "923 31",
+      "city": "Storuman",
+      "lat": 65.09608,
+      "lon": 17.11475,
+      "home": "https://www.ica.se/butiker/supermarket/storuman/ica-supermarket-storuman-1004477/",
       "prices": true,
       "offers": true
     },
@@ -25156,6 +27340,20 @@
       "lat": 55.91384,
       "lon": 13.10909,
       "home": "https://www.ica.se/butiker/supermarket/svalov/ica-supermarket-svalov-1003766/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004089",
+      "chain": "ica",
+      "external_id": "1004089",
+      "name": "ICA Supermarket Sveg",
+      "address": "Ljusnegatan 3, 84232 Sveg",
+      "postcode": "842 32",
+      "city": "Sveg",
+      "lat": 62.0335,
+      "lon": 14.36481,
+      "home": "https://www.ica.se/butiker/supermarket/harjedalen/ica-supermarket-sveg-1004089/",
       "prices": true,
       "offers": true
     },
@@ -25226,6 +27424,20 @@
       "lat": 63.90122,
       "lon": 20.55111,
       "home": "https://www.ica.se/butiker/supermarket/umea/ica-supermarket-savar-1004425/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004139",
+      "chain": "ica",
+      "external_id": "1004139",
+      "name": "ICA Supermarket Sävja",
+      "address": "Nämndemansvägen, 75752 Uppsala",
+      "postcode": "757 52",
+      "city": "Uppsala",
+      "lat": 59.82031,
+      "lon": 17.69795,
+      "home": "https://www.ica.se/butiker/supermarket/uppsala/ica-supermarket-savja-1004139/",
       "prices": true,
       "offers": true
     },
@@ -25398,6 +27610,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003693",
+      "chain": "ica",
+      "external_id": "1003693",
+      "name": "ICA Supermarket Tierp",
+      "address": "Handelsvägen 2C, 81591 Tierp",
+      "postcode": "815 91",
+      "city": "Tierp",
+      "lat": 60.34511,
+      "lon": 17.49161,
+      "home": "https://www.ica.se/butiker/supermarket/tierp/ica-supermarket-tierp-1003693/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003664",
+      "chain": "ica",
+      "external_id": "1003664",
+      "name": "ICA Supermarket Tingsryd",
+      "address": "Lokgatan 1B, 36230 Tingsryd",
+      "postcode": "362 30",
+      "city": "Tingsryd",
+      "lat": 56.52551,
+      "lon": 14.97268,
+      "home": "https://www.ica.se/butiker/supermarket/tingsryd/ica-supermarket-tingsryd-1003664/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003753",
       "chain": "ica",
       "external_id": "1003753",
@@ -25440,6 +27680,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003821",
+      "chain": "ica",
+      "external_id": "1003821",
+      "name": "ICA Supermarket Torgkassen, Uppsala",
+      "address": "Vaksalagatan 30, 75331 Uppsala",
+      "postcode": "753 31",
+      "city": "Uppsala",
+      "lat": 59.86223,
+      "lon": 17.64643,
+      "home": "https://www.ica.se/butiker/supermarket/uppsala/ica-supermarket-torgkassen-1003821/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003822",
       "chain": "ica",
       "external_id": "1003822",
@@ -25468,6 +27722,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004541",
+      "chain": "ica",
+      "external_id": "1004541",
+      "name": "ICA Supermarket Tornet Ulricehamn",
+      "address": "Strandgatan 6, 52331 Ulricehamn",
+      "postcode": "523 31",
+      "city": "Ulricehamn",
+      "lat": 57.7925,
+      "lon": 13.41138,
+      "home": "https://www.ica.se/butiker/supermarket/ulricehamn/ica-supermarket-tornet-ulricehamn-1004541/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003789",
       "chain": "ica",
       "external_id": "1003789",
@@ -25492,6 +27760,20 @@
       "lat": 63.17884,
       "lon": 14.6381,
       "home": "https://www.ica.se/butiker/supermarket/ostersund/ica-supermarket-traktoren-1004121/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003658",
+      "chain": "ica",
+      "external_id": "1003658",
+      "name": "ICA Supermarket Trelleborg",
+      "address": "Nygatan 36, 23143 Trelleborg",
+      "postcode": "231 43",
+      "city": "Trelleborg",
+      "lat": 55.37443,
+      "lon": 13.15763,
+      "home": "https://www.ica.se/butiker/supermarket/trelleborg/ica-supermarket-trelleborg-1003658/",
       "prices": true,
       "offers": true
     },
@@ -25566,6 +27848,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003839",
+      "chain": "ica",
+      "external_id": "1003839",
+      "name": "ICA Supermarket Täby Kyrkby",
+      "address": "Midgårdsvägen 2, 18774 Täby",
+      "postcode": "187 74",
+      "city": "Täby",
+      "lat": 59.49355,
+      "lon": 18.06566,
+      "home": "https://www.ica.se/butiker/supermarket/taby/ica-supermarket-taby-kyrkby-1003839/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004540",
       "chain": "ica",
       "external_id": "1004540",
@@ -25618,6 +27914,20 @@
       "lat": 57.13678,
       "lon": 12.71721,
       "home": "https://www.ica.se/butiker/supermarket/falkenberg/ica-supermarket-ullared-1003847/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003785",
+      "chain": "ica",
+      "external_id": "1003785",
+      "name": "ICA Supermarket Vaggeryd",
+      "address": "Järnvägsgatan 2, 56730 Vaggeryd",
+      "postcode": "567 30",
+      "city": "Vaggeryd",
+      "lat": 57.49888,
+      "lon": 14.14898,
+      "home": "https://www.ica.se/butiker/supermarket/vaggeryd/ica-supermarket-vaggeryd-1003785/",
       "prices": true,
       "offers": true
     },
@@ -25734,6 +28044,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003856",
+      "chain": "ica",
+      "external_id": "1003856",
+      "name": "ICA Supermarket Vansbro",
+      "address": "Järnavägen 1, 78050 Vansbro",
+      "postcode": "780 50",
+      "city": "Vansbro",
+      "lat": 60.509,
+      "lon": 14.23038,
+      "home": "https://www.ica.se/butiker/supermarket/vansbro/ica-supermarket-vansbro-1003856/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003527",
       "chain": "ica",
       "external_id": "1003527",
@@ -25744,6 +28068,20 @@
       "lat": 58.12602,
       "lon": 11.71249,
       "home": "https://www.ica.se/butiker/supermarket/orust/ica-supermarket-varekilsboden-1003527/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003857",
+      "chain": "ica",
+      "external_id": "1003857",
+      "name": "ICA Supermarket Varuhuset Tallen",
+      "address": "Volgsjövägen 36, 91232 Vilhelmina",
+      "postcode": "912 32",
+      "city": "Vilhelmina",
+      "lat": 64.62502,
+      "lon": 16.65407,
+      "home": "https://www.ica.se/butiker/supermarket/vilhelmina/ica-supermarket-varuhuset-tallen-1003857/",
       "prices": true,
       "offers": true
     },
@@ -25916,6 +28254,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004172",
+      "chain": "ica",
+      "external_id": "1004172",
+      "name": "ICA Supermarket Västermalmsgallerian",
+      "address": "S:t Eriksgatan 45, 11234 Stockholm",
+      "postcode": "112 34",
+      "city": "Stockholm",
+      "lat": 59.33465,
+      "lon": 18.03235,
+      "home": "https://www.ica.se/butiker/supermarket/stockholm/ica-supermarket-vastermalmsgallerian-1004172/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003564",
       "chain": "ica",
       "external_id": "1003564",
@@ -25982,6 +28334,20 @@
       "lat": 55.43428,
       "lon": 13.84118,
       "home": "https://www.ica.se/butiker/supermarket/ystad/ica-supermarket-ystad-1003787/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004400",
+      "chain": "ica",
+      "external_id": "1004400",
+      "name": "ICA Supermarket Älandsbro",
+      "address": "Hammarvägen 1, 87010 Älandsbro",
+      "postcode": "870 10",
+      "city": "Älandsbro",
+      "lat": 62.67706,
+      "lon": 17.84213,
+      "home": "https://www.ica.se/butiker/supermarket/harnosand/ica-supermarket-alandsbro-1004400/",
       "prices": true,
       "offers": true
     },
@@ -26112,6 +28478,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004567",
+      "chain": "ica",
+      "external_id": "1004567",
+      "name": "ICA Supermarket Ånge",
+      "address": "Norra Borgsjövägen 24, 84132 Ånge",
+      "postcode": "841 32",
+      "city": "Ånge",
+      "lat": 62.52458,
+      "lon": 15.67429,
+      "home": "https://www.ica.se/butiker/supermarket/ange/ica-supermarket-ange-1004567/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004338",
       "chain": "ica",
       "external_id": "1004338",
@@ -26122,6 +28502,20 @@
       "lat": 63.39891,
       "lon": 13.07623,
       "home": "https://www.ica.se/butiker/supermarket/are/ica-supermarket-are-1004338/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003759",
+      "chain": "ica",
+      "external_id": "1003759",
+      "name": "ICA Supermarket Årjäng",
+      "address": "Kvarnåsgatan 8A, 67230 Årjäng",
+      "postcode": "672 30",
+      "city": "Årjäng",
+      "lat": 59.39332,
+      "lon": 12.13182,
+      "home": "https://www.ica.se/butiker/supermarket/arjang/ica-supermarket-arjang-1003759/",
       "prices": true,
       "offers": true
     },
@@ -26224,6 +28618,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003784",
+      "chain": "ica",
+      "external_id": "1003784",
+      "name": "ICA Supermarket Örbyhus",
+      "address": "Uppsalavägen 5, 74802 Örbyhus",
+      "postcode": "748 02",
+      "city": "Örbyhus",
+      "lat": 60.22722,
+      "lon": 17.70558,
+      "home": "https://www.ica.se/butiker/supermarket/tierp/ica-supermarket-orbyhus-1003784/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004596",
+      "chain": "ica",
+      "external_id": "1004596",
+      "name": "ICA Supermarket Örkelljunga",
+      "address": "David Anders Gata 6, 28637 Örkelljunga",
+      "postcode": "286 37",
+      "city": "Örkelljunga",
+      "lat": 56.28177,
+      "lon": 13.27935,
+      "home": "https://www.ica.se/butiker/supermarket/orkelljunga/ica-supermarket-orkelljunga-1004596/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003598",
       "chain": "ica",
       "external_id": "1003598",
@@ -26262,6 +28684,20 @@
       "lat": 60.24949,
       "lon": 18.34875,
       "home": "https://www.ica.se/butiker/supermarket/uppsala/ica-supermarket-osthammar-1051015/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003602",
+      "chain": "ica",
+      "external_id": "1003602",
+      "name": "ICA Supermarket Östra Husby",
+      "address": "Bygdevägen 7, Östra Husby, 61024 Vikbolandet",
+      "postcode": "610 24",
+      "city": "Vikbolandet",
+      "lat": 58.5765,
+      "lon": 16.56781,
+      "home": "https://www.ica.se/butiker/supermarket/norrkoping/ica-supermarket-ostra-husby-1003602/",
       "prices": true,
       "offers": true
     },
@@ -26448,6 +28884,20 @@
       "offers": true
     },
     {
+      "id": "ica-1045001",
+      "chain": "ica",
+      "external_id": "1045001",
+      "name": "ICA ToGo Björnen Åre",
+      "address": "Björnen Ekorren 2, 83797 Åre",
+      "postcode": "837 97",
+      "city": "Åre",
+      "lat": 63.38693,
+      "lon": 13.1526,
+      "home": "https://www.ica.se/butiker/nara/are/lilla-ica-bjornen-1045001/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1184018",
       "chain": "ica",
       "external_id": "1184018",
@@ -26518,6 +28968,20 @@
       "offers": true
     },
     {
+      "id": "ica-1068003",
+      "chain": "ica",
+      "external_id": "1068003",
+      "name": "ICA ToGo Hedekashallen",
+      "address": "Dinglevägen 3, 45541 Hedekas",
+      "postcode": "455 41",
+      "city": "Hedekas",
+      "lat": 58.64445,
+      "lon": 11.77878,
+      "home": "https://www.ica.se/butiker/nara/munkedal/ica-togo-hedekashallen-1068003/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1095003",
       "chain": "ica",
       "external_id": "1095003",
@@ -26556,6 +29020,20 @@
       "lat": 59.61632,
       "lon": 16.55586,
       "home": "https://www.ica.se/butiker/nara/vasteras/ica-togo-kopparlunden-1100001/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1207021",
+      "chain": "ica",
+      "external_id": "1207021",
+      "name": "ICA ToGo Källby",
+      "address": "Stinsvägen, 53173 Källby",
+      "postcode": "531 73",
+      "city": "Källby",
+      "lat": 58.51087,
+      "lon": 13.30132,
+      "home": "https://www.ica.se/butiker/kvantum/gotene/ica-togo-kallby-1207021/",
       "prices": true,
       "offers": true
     },
@@ -26700,6 +29178,20 @@
       "offers": true
     },
     {
+      "id": "ica-1077001",
+      "chain": "ica",
+      "external_id": "1077001",
+      "name": "ICA ToGo Ängsmon",
+      "address": "Skylvägen 2, 83176 Östersund",
+      "postcode": "831 76",
+      "city": "Östersund",
+      "lat": 63.14436,
+      "lon": 14.75696,
+      "home": "https://www.ica.se/butiker/supermarket/ostersund/ica-togo-angsmon-1077001/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1068001",
       "chain": "ica",
       "external_id": "1068001",
@@ -26724,6 +29216,34 @@
       "lat": 56.0535,
       "lon": 14.02307,
       "home": "https://www.ica.se/butiker/nara/kristianstad/ica-togo-onnestad-1097006/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003956",
+      "chain": "ica",
+      "external_id": "1003956",
+      "name": "ICA Toppen, Höllviken",
+      "address": "Kungstorpsvägen 8B, 23632 Höllviken",
+      "postcode": "236 32",
+      "city": "Höllviken",
+      "lat": 55.42577,
+      "lon": 12.96506,
+      "home": "https://www.ica.se/butiker/kvantum/vellinge/ica-toppen-hollviken-1003956/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003816",
+      "chain": "ica",
+      "external_id": "1003816",
+      "name": "ICA Tor Center",
+      "address": "Berlins väg 8, 81340 Torsåker",
+      "postcode": "813 40",
+      "city": "Torsåker",
+      "lat": 60.51236,
+      "lon": 16.47373,
+      "home": "https://www.ica.se/butiker/nara/hofors/ica-tor-center-1003816/",
       "prices": true,
       "offers": true
     },
@@ -26812,6 +29332,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003835",
+      "chain": "ica",
+      "external_id": "1003835",
+      "name": "ICA Träffen, Mullhyttan",
+      "address": "Mullhytte Letstig 17, 71694 Mullhyttan",
+      "postcode": "716 94",
+      "city": "Mullhyttan",
+      "lat": 59.15251,
+      "lon": 14.68954,
+      "home": "https://www.ica.se/butiker/nara/lekeberg/ica-traffen-mullhyttan-1003835/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003744",
       "chain": "ica",
       "external_id": "1003744",
@@ -26864,6 +29398,20 @@
       "lat": 60.00091,
       "lon": 13.59476,
       "home": "https://www.ica.se/butiker/nara/hagfors/ahstroms-livs-1003581/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004702",
+      "chain": "ica",
+      "external_id": "1004702",
+      "name": "Kronhallen ICA Supermarket Degerfors",
+      "address": "Medborgargatan 2, 69330 Degerfors",
+      "postcode": "693 30",
+      "city": "Degerfors",
+      "lat": 59.23577,
+      "lon": 14.43074,
+      "home": "https://www.ica.se/butiker/supermarket/degerfors/kronhallen-ica-supermarket-degerfors-1004702/",
       "prices": true,
       "offers": true
     },
@@ -27008,6 +29556,20 @@
       "offers": true
     },
     {
+      "id": "ica-1015001",
+      "chain": "ica",
+      "external_id": "1015001",
+      "name": "Maxi ICA Stormarknad Bromma",
+      "address": "Köpsvängen 4, 16867 Bromma",
+      "postcode": "168 67",
+      "city": "Bromma",
+      "lat": 59.35426,
+      "lon": 17.95524,
+      "home": "https://www.ica.se/butiker/maxi/stockholm/maxi-ica-stormarknad-bromma-1015001/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003838",
       "chain": "ica",
       "external_id": "1003838",
@@ -27120,6 +29682,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003411",
+      "chain": "ica",
+      "external_id": "1003411",
+      "name": "Maxi ICA Stormarknad Falun",
+      "address": "Bataljonsvägen 11, 79140 Falun",
+      "postcode": "791 40",
+      "city": "Falun",
+      "lat": 60.60697,
+      "lon": 15.6586,
+      "home": "https://www.ica.se/butiker/maxi/falun/maxi-ica-stormarknad-falun-1003411/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003430",
       "chain": "ica",
       "external_id": "1003430",
@@ -27130,6 +29706,20 @@
       "lat": 59.21854,
       "lon": 17.94836,
       "home": "https://www.ica.se/butiker/maxi/huddinge/maxi-ica-stormarknad-flemingsberg-1003430/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003781",
+      "chain": "ica",
+      "external_id": "1003781",
+      "name": "Maxi ICA Stormarknad Flygstaden",
+      "address": "Karlsrovägen 81, 30241 Halmstad",
+      "postcode": "302 41",
+      "city": "Halmstad",
+      "lat": 56.679,
+      "lon": 12.80629,
+      "home": "https://www.ica.se/butiker/maxi/halmstad/maxi-ica-stormarknad-flygstaden-1003781/",
       "prices": true,
       "offers": true
     },
@@ -27186,6 +29776,20 @@
       "lat": 57.68022,
       "lon": 12.00512,
       "home": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-goteborg-1004219/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003777",
+      "chain": "ica",
+      "external_id": "1003777",
+      "name": "Maxi ICA Stormarknad Haninge",
+      "address": "Österport 4, 13665 Haninge",
+      "postcode": "136 65",
+      "city": "Haninge",
+      "lat": 59.18147,
+      "lon": 18.15748,
+      "home": "https://www.ica.se/butiker/maxi/haninge/maxi-ica-stormarknad-haninge-1003777/",
       "prices": true,
       "offers": true
     },
@@ -27274,6 +29878,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003949",
+      "chain": "ica",
+      "external_id": "1003949",
+      "name": "Maxi ICA Stormarknad Härnösand",
+      "address": "Kaptensgatan 8, 87152 Härnösand",
+      "postcode": "871 52",
+      "city": "Härnösand",
+      "lat": 62.63669,
+      "lon": 17.92837,
+      "home": "https://www.ica.se/butiker/maxi/harnosand/maxi-ica-stormarknad-harnosand-1003949/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003545",
       "chain": "ica",
       "external_id": "1003545",
@@ -27284,20 +29902,6 @@
       "lat": 56.16431,
       "lon": 13.78049,
       "home": "https://www.ica.se/butiker/maxi/hassleholm/maxi-ica-stormarknad-hassleholm-1003545/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1003954",
-      "chain": "ica",
-      "external_id": "1003954",
-      "name": "Maxi ICA Stormarknad Högsbo, Göteborg",
-      "address": "Lona Knapes gata 1, 42132 Västra Frölunda",
-      "postcode": "421 32",
-      "city": "Västra Frölunda",
-      "lat": 57.65071,
-      "lon": 11.94889,
-      "home": "https://www.ica.se/butiker/maxi/goteborg/maxi-ica-stormarknad-hogsbo-1003954/",
       "prices": true,
       "offers": true
     },
@@ -27358,6 +29962,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004704",
+      "chain": "ica",
+      "external_id": "1004704",
+      "name": "Maxi ICA Stormarknad Karlskoga",
+      "address": "Gesällgatan 5, 69134 Karlskoga",
+      "postcode": "691 34",
+      "city": "Karlskoga",
+      "lat": 59.32823,
+      "lon": 14.50692,
+      "home": "https://www.ica.se/butiker/maxi/karlskoga/maxi-ica-stormarknad-karlskoga-1004704/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004028",
       "chain": "ica",
       "external_id": "1004028",
@@ -27386,6 +30004,20 @@
       "offers": true
     },
     {
+      "id": "ica-1004034",
+      "chain": "ica",
+      "external_id": "1004034",
+      "name": "Maxi ICA Stormarknad Katrineholm",
+      "address": "Starrvägen 17, 64149 Katrineholm",
+      "postcode": "641 49",
+      "city": "Katrineholm",
+      "lat": 59.00278,
+      "lon": 16.22539,
+      "home": "https://www.ica.se/butiker/maxi/katrineholm/maxi-ica-stormarknad-katrineholm-1004034/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004057",
       "chain": "ica",
       "external_id": "1004057",
@@ -27396,6 +30028,20 @@
       "lat": 56.02535,
       "lon": 14.16907,
       "home": "https://www.ica.se/butiker/maxi/kristianstad/maxi-ica-stormarknad-kristianstad-1004057/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004299",
+      "chain": "ica",
+      "external_id": "1004299",
+      "name": "Maxi ICA Stormarknad Kristinehamn",
+      "address": "Närkevägen 28, 68143 Kristinehamn",
+      "postcode": "681 43",
+      "city": "Kristinehamn",
+      "lat": 59.31177,
+      "lon": 14.12878,
+      "home": "https://www.ica.se/butiker/maxi/kristinehamn/maxi-ica-stormarknad-kristinehamn-1004299/",
       "prices": true,
       "offers": true
     },
@@ -27526,6 +30172,34 @@
       "offers": true
     },
     {
+      "id": "ica-1004060",
+      "chain": "ica",
+      "external_id": "1004060",
+      "name": "Maxi ICA Stormarknad Löddeköpinge",
+      "address": "Marknadsvägen, Center Syd, 24642 Löddeköpinge",
+      "postcode": "246 42",
+      "city": "Löddeköpinge",
+      "lat": 55.76809,
+      "lon": 12.99096,
+      "home": "https://www.ica.se/butiker/maxi/kavlinge/maxi-ica-stormarknad-loddekopinge-1004060/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004492",
+      "chain": "ica",
+      "external_id": "1004492",
+      "name": "Maxi ICA Stormarknad Malmö",
+      "address": "Cypressvägen 4, 21363 Malmö",
+      "postcode": "213 63",
+      "city": "Malmö",
+      "lat": 55.57325,
+      "lon": 13.03664,
+      "home": "https://www.ica.se/butiker/maxi/malmo/maxi-ica-stormarknad-malmo-1004492/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1004243",
       "chain": "ica",
       "external_id": "1004243",
@@ -27550,6 +30224,20 @@
       "lat": 61.00578,
       "lon": 14.59665,
       "home": "https://www.ica.se/butiker/maxi/mora/maxi-ica-stormarknad-mora-1003419/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003735",
+      "chain": "ica",
+      "external_id": "1003735",
+      "name": "Maxi ICA Stormarknad Moraberg",
+      "address": "Morabergsvägen 26, 15242 Södertälje",
+      "postcode": "152 42",
+      "city": "Södertälje",
+      "lat": 59.19962,
+      "lon": 17.66934,
+      "home": "https://www.ica.se/butiker/maxi/sodertalje/maxi-ica-stormarknad-moraberg-1003735/",
       "prices": true,
       "offers": true
     },
@@ -27680,6 +30368,34 @@
       "offers": true
     },
     {
+      "id": "ica-1003513",
+      "chain": "ica",
+      "external_id": "1003513",
+      "name": "Maxi ICA Stormarknad Ronneby",
+      "address": "Karlshamnsvägen 8, 37231 Ronneby",
+      "postcode": "372 31",
+      "city": "Ronneby",
+      "lat": 56.21502,
+      "lon": 15.2723,
+      "home": "https://www.ica.se/butiker/maxi/ronneby/maxi-ica-stormarknad-ronneby-1003513/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003916",
+      "chain": "ica",
+      "external_id": "1003916",
+      "name": "Maxi ICA Stormarknad Råå Helsingborg",
+      "address": "Landskronavägen 33, 25232 Helsingborg",
+      "postcode": "252 32",
+      "city": "Helsingborg",
+      "lat": 56.0023,
+      "lon": 12.7452,
+      "home": "https://www.ica.se/butiker/maxi/helsingborg/maxi-ica-stormarknad-raa-1003916/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003396",
       "chain": "ica",
       "external_id": "1003396",
@@ -27690,6 +30406,20 @@
       "lat": 60.62383,
       "lon": 16.77242,
       "home": "https://www.ica.se/butiker/maxi/sandviken/maxi-ica-stormarknad-sandviken-1003396/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1003910",
+      "chain": "ica",
+      "external_id": "1003910",
+      "name": "Maxi ICA Stormarknad Skellefteå",
+      "address": "Varugatan 28, 93176 Skellefteå",
+      "postcode": "931 76",
+      "city": "Skellefteå",
+      "lat": 64.76565,
+      "lon": 21.02495,
+      "home": "https://www.ica.se/butiker/maxi/skelleftea/maxi-ica-stormarknad-skelleftea-1003910/",
       "prices": true,
       "offers": true
     },
@@ -27718,6 +30448,20 @@
       "lat": 59.35839,
       "lon": 17.98009,
       "home": "https://www.ica.se/butiker/maxi/solna/maxi-ica-stormarknad-solna-1003380/",
+      "prices": true,
+      "offers": true
+    },
+    {
+      "id": "ica-1004488",
+      "chain": "ica",
+      "external_id": "1004488",
+      "name": "Maxi ICA Stormarknad Stenhagen Uppsala",
+      "address": "Fyrisparksvägen 1, 75267 Uppsala",
+      "postcode": "752 67",
+      "city": "Uppsala",
+      "lat": 59.84855,
+      "lon": 17.56014,
+      "home": "https://www.ica.se/butiker/maxi/uppsala/maxi-ica-stormarknad-stenhagen-uppsala-1004488/",
       "prices": true,
       "offers": true
     },
@@ -27862,6 +30606,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003555",
+      "chain": "ica",
+      "external_id": "1003555",
+      "name": "Maxi ICA Stormarknad Vetlanda",
+      "address": "Nygatan 3, 57433 Vetlanda",
+      "postcode": "574 33",
+      "city": "Vetlanda",
+      "lat": 57.42572,
+      "lon": 15.09563,
+      "home": "https://www.ica.se/butiker/maxi/vetlanda/maxi-ica-stormarknad-vetlanda-1003555/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003730",
       "chain": "ica",
       "external_id": "1003730",
@@ -27932,6 +30690,20 @@
       "offers": true
     },
     {
+      "id": "ica-1003571",
+      "chain": "ica",
+      "external_id": "1003571",
+      "name": "Maxi ICA Stormarknad Växjö",
+      "address": "Hejaregatan 30, 35246 Växjö",
+      "postcode": "352 46",
+      "city": "Växjö",
+      "lat": 56.88362,
+      "lon": 14.76592,
+      "home": "https://www.ica.se/butiker/maxi/vaxjo/maxi-ica-stormarknad-vaxjo-1003571/",
+      "prices": true,
+      "offers": true
+    },
+    {
       "id": "ica-1003525",
       "chain": "ica",
       "external_id": "1003525",
@@ -27956,20 +30728,6 @@
       "lat": 56.25209,
       "lon": 12.89128,
       "home": "https://www.ica.se/butiker/maxi/angelholm/maxi-ica-stormarknad-angelholm-1003594/",
-      "prices": true,
-      "offers": true
-    },
-    {
-      "id": "ica-1004097",
-      "chain": "ica",
-      "external_id": "1004097",
-      "name": "Maxi ICA Stormarknad Örebro Boglundsängen",
-      "address": "Boglundsgatan 2, 70374 Örebro",
-      "postcode": "703 74",
-      "city": "Örebro",
-      "lat": 59.29662,
-      "lon": 15.20606,
-      "home": "https://www.ica.se/butiker/maxi/orebro/maxi-ica-stormarknad-orebro-boglundsangen-1004097/",
       "prices": true,
       "offers": true
     },
